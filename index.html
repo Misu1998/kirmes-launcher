@@ -49,8 +49,15 @@ setInterval(updateGreeting,60000)
 <section><div><small>Fairground Online · Einzelspieler · 1.9.11</small><h1>Deine Kirmes.<br><span>Dein Betrieb.</span></h1><p>Verwalte 23 Mods, führe deine Kasse und behalte Personal, Wetter und Umsatz im Blick. Neue Versionen installierst du mit einem Klick im Launcher.</p>
 <a class="d" href="https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip">↓ &nbsp; Für Windows herunterladen</a><p style="font-size:14px">Kostenlos · Windows x64 · ZIP · ca. 79 MB · <a href="#mods">Alle Mods ansehen</a></p></div>
 <svg viewBox="0 0 420 450" role="img" aria-label="Leuchtendes Riesenrad"><defs><g id="arm"><path d="M210 190V40" stroke="#61ecd9" stroke-width="2"/><circle cx="210" cy="40" r="13" fill="#ffb479" stroke="#ffd19e" stroke-width="3"/></g></defs>
-<g fill="none" stroke="#69f8df"><circle cx="210" cy="190" r="151" stroke-width="5"/><circle cx="210" cy="190" r="134" stroke-dasharray="2 7" stroke-width="4"/><circle cx="210" cy="190" r="177" opacity=".23"/>
+<style>
+@keyframes wheel-turn{to{transform:rotate(1turn)}}
+.wheel-rotor{transform-box:view-box;transform-origin:210px 190px;animation:wheel-turn 32s linear infinite}
+@media(prefers-reduced-motion:reduce){.wheel-rotor{animation:none}}
+</style>
+<g fill="none" stroke="#69f8df"><circle cx="210" cy="190" r="177" opacity=".23"/>
+<g class="wheel-rotor"><circle cx="210" cy="190" r="151" stroke-width="5"/><circle cx="210" cy="190" r="134" stroke-dasharray="2 7" stroke-width="4"/>
 <use href="#arm" transform="rotate(0 210 190)"/><use href="#arm" transform="rotate(22.5 210 190)"/><use href="#arm" transform="rotate(45 210 190)"/><use href="#arm" transform="rotate(67.5 210 190)"/><use href="#arm" transform="rotate(90 210 190)"/><use href="#arm" transform="rotate(112.5 210 190)"/><use href="#arm" transform="rotate(135 210 190)"/><use href="#arm" transform="rotate(157.5 210 190)"/><use href="#arm" transform="rotate(180 210 190)"/><use href="#arm" transform="rotate(202.5 210 190)"/><use href="#arm" transform="rotate(225 210 190)"/><use href="#arm" transform="rotate(247.5 210 190)"/><use href="#arm" transform="rotate(270 210 190)"/><use href="#arm" transform="rotate(292.5 210 190)"/><use href="#arm" transform="rotate(315 210 190)"/><use href="#arm" transform="rotate(337.5 210 190)"/>
+</g>
 <path d="M124 393L210 190L296 393M78 393H342" stroke-width="8" stroke-linecap="round"/><circle cx="210" cy="190" r="20" fill="#102535" stroke-width="6"/><path d="M45 415H375" opacity=".3"/></g></svg></section>
 <style>
 header{flex-wrap:wrap;gap:12px}header nav{display:flex;gap:20px;align-items:center}header a[href="#news"]{color:#65f4d4;font-weight:650}
