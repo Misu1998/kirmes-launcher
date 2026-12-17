@@ -1,6 +1,6 @@
 # Kirmes Launcher
 
-24 Mods für Fairground Online im Einzelspieler. Kostenlos für Windows x64.
+23 Mods für Fairground Online im Einzelspieler. Kostenlos für Windows x64.
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
@@ -12,8 +12,7 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 | Taste | Funktion |
 |---|---|
-| F5 | Schausteller-Handy mit Musiksteuerung |
-| Strg + M | Musikplayer |
+| F5 | Schausteller-Handy |
 | Pos1 | Kirmesbüro |
 | F7 | Kirmesbetrieb |
 | F8 | Kontostand |
@@ -21,11 +20,9 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-## Neu in 1.9.8
+## Neu in 1.9.9
 
-Nach dem Update bei geschlossenem Spiel einmal „Mod-Paket installieren“ wählen, um Kirmes Musik hinzuzufügen. Das Fahrgeschäft heißt jetzt auch im Büro und im Handy „Mega Dance“. Preis und Zuordnungen bleiben erhalten.
-
-Lege MP3-, OGG- oder WAV-Dateien bis 100 MB im Unterordner „Kirmes“ deines Windows-Musikordners ab. Öffne mit F5 das Handy und tippe auf „Musik“. Mit „Neu laden“ liest du die Dateien ein. Stelle Titel, Lautstärke und Wiedergabe ein. „Modus“ wechselt zwischen persönlicher Musik und einem Lautsprecher an der nächsten Kasse im Umkreis von 20 Metern. Deine Musik bleibt lokal. Mit Strg + M öffnest du den Player auch ohne Handy.
+Die zusätzliche Musik-Mod und die Musiksteuerung im F5-Handy entfallen. Nutze die Musikfunktion von Fairground Online. Deine Musikdateien und deine Karriere bleiben erhalten. Nur bei Version 1.9.8 ist ein manuelles Update nötig. Schließe Spiel und Launcher, entpacke die neue ZIP in den bisherigen Launcher-Ordner und ersetze die mitgelieferten Dateien. Öffne den Launcher und wähle „Mod-Paket installieren“.
 
 ## Karriere
 
