@@ -20,7 +20,11 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-## Neu in 1.9.9
+## Neu in 1.9.10
+
+Alle 23 Mods sind an Fairground Online 1.1.4 (Steam-Build 27459108) angepasst. Die Erkennung des Einzelspielers und die Besuchersteuerung funktionieren wieder. Schließe das Spiel und wähle im Launcher „Updates prüfen“. Deine Karriere bleibt erhalten.
+
+## Hinweise zu 1.9.9
 
 Die zusätzliche Musik-Mod und die Musiksteuerung im F5-Handy entfallen. Nutze die Musikfunktion von Fairground Online. Deine Musikdateien und deine Karriere bleiben erhalten. Nur bei Version 1.9.8 ist ein manuelles Update nötig. Schließe Spiel und Launcher, entpacke die neue ZIP in den bisherigen Launcher-Ordner und ersetze die mitgelieferten Dateien. Öffne den Launcher und wähle „Mod-Paket installieren“.
 
