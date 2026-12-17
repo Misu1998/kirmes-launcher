@@ -20,6 +20,10 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+## Neu in 1.9.11
+
+Im Schaustellerbüro kaufst du Fahrgeschäfte und Stände jetzt ausschließlich zum regulären Preis. Der Gebrauchtmarkt und seine Tagesangebote entfallen. Bereits gekaufte Betriebe behalten ihren Zustand und ihren ursprünglichen Kaufpreis. Dein Kontostand bleibt erhalten.
+
 ## Neu in 1.9.10
 
 Alle 23 Mods sind an Fairground Online 1.1.4 (Steam-Build 27459108) angepasst. Die Erkennung des Einzelspielers und die Besuchersteuerung funktionieren wieder. Schließe das Spiel und wähle im Launcher „Updates prüfen“. Deine Karriere bleibt erhalten.
@@ -42,7 +46,7 @@ Das Handy öffnet sich ausschließlich mit F5. Pos1 bleibt dem Kirmesbüro vorbe
 
 Strg + F6 im Launcher schaltet eigene Mods vor dem Spielstart aus und wieder ein. Im Spiel pausiert die Taste die Funktionen. In erkannten Steam-Lobbys bleibt die Pause aktiv. MelonLoader und fremde Mods bleiben unverändert.
 
-Mod-Profile, Mod-Check, einzelne Updates und automatische Karrieresicherungen vor künftigen Updates. Im Büro gibt es Teamplanung, Gebrauchtmarkt und neue Kosten im Simulationstag. Das Handy (F5) zeigt Teamnachrichten, Berichte und die Wettervorschau.
+Mod-Profile, Mod-Check, einzelne Updates und automatische Karrieresicherungen vor künftigen Updates. Im Büro gibt es Teamplanung und neue Kosten im Simulationstag. Das Handy (F5) zeigt Teamnachrichten, Berichte und die Wettervorschau.
 
 [Mod-Galerie](https://misu1998.github.io/kirmes-launcher/#mods) · [Roadmap](https://misu1998.github.io/kirmes-launcher/#roadmap) · [Fehler und Ideen](https://github.com/Misu1998/kirmes-launcher/issues)
 
