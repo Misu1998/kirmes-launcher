@@ -19,3 +19,9 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 | Ende | Live-Wetter |
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Neu in 1.9.0
+
+Mod-Profile, Mod-Check, einzelne Updates und automatische Karrieresicherungen vor künftigen Updates. Im Büro gibt es Teamplanung, Gebrauchtmarkt und neue Kosten im Simulationstag. Das Handy (F5) zeigt Teamnachrichten, Berichte und die Wettervorschau.
+
+[Mod-Galerie](https://misu1998.github.io/kirmes-launcher/#mods) · [Roadmap](https://misu1998.github.io/kirmes-launcher/#roadmap) · [Fehler und Ideen](https://github.com/Misu1998/kirmes-launcher/issues)
