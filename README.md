@@ -20,7 +20,9 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-## Neu in 1.9.2
+## Neu in 1.9.3
+
+Beim Start erscheint eine kurze Begrüßung passend zur Jahreszeit, zu Halloween oder zu Weihnachten.
 
 Das Handy öffnet sich ausschließlich mit F5. Pos1 bleibt dem Kirmesbüro vorbehalten.
 
