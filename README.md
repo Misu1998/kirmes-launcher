@@ -20,13 +20,13 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-## Neu in 1.9.5
+## Neu in 1.9.6
 
 Neue Karrieren starten bei 0 €. Für die erste Wurfbude musst du selbst 350 € kassieren. Deine bestehende Karriere bleibt erhalten. Die neue Mod Besucherverhalten bildet auf gemeinsamen Wegen Paare und Gruppen mit drei bis vier Gästen. Nach einem Update kannst du die neue Mod bei geschlossenem Spiel über „Mod-Paket installieren“ hinzufügen.
 
 Über „Deinstallieren“ kannst du einzelne oder alle eigenen Mods und auf Wunsch den Launcher entfernen. Deine Karriere und Sicherungen bleiben erhalten.
 
-Gib deiner Firma im Schaustellerbüro unter Karriere einen eigenen Namen. Unter Sicherungen kannst du nach Bestätigung mit 0 € neu starten. Vorher wird die bisherige Karriere gesichert. Ohne Neustart bleibt dein Kontostand erhalten.
+Gib deiner Firma im Schaustellerbüro unter Karriere einen eigenen Namen. Mit dem goldenen Button „Karriere zurücksetzen“ neben „Karriere sichern“ oder oben im Büro kannst du nach Bestätigung mit 0 € neu starten. Vorher wird die bisherige Karriere gesichert. Ohne Neustart bleibt dein Kontostand erhalten.
 
 Beim Start erscheint eine kurze Begrüßung passend zur Jahreszeit, zu Halloween oder zu Weihnachten.
 
