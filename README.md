@@ -20,11 +20,21 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-## Neu in 1.10.0
+## Neu in 1.12.0
+
+- F5 → Erfolge oder Schaustellerbüro → Firma. Zehn Geldprämien lassen sich pro Karriere jeweils einmal abholen. Beende vorher deine Schicht. Nur selbst kassierte Einnahmen zählen zur ersten Anschaffung.
+- F5 → Team → Teamchat bietet vorgegebene Fragen. Bank zeigt den Kontoauszug. Unter Einstellungen kannst du die sechs Apps umsortieren und den Hellmodus wählen.
+- F7 → Leasing. Nach 2 % Anzahlung zahlst du 60 Tagesraten zu je 1,2 %. Danach kannst du für 36 % übernehmen, zurückgeben oder um zwölf Raten verlängern. Bei drei aufeinanderfolgenden Ausfällen wird das Geschäft zurückgenommen.
+- Im Büro findest du unter Firma die Konten, Bewerbungen, Prämien, den Festkalender und Gebote für Standplätze. Alle 30 Tage fallen pro Betrieb 25 € Verwaltungskosten an.
+- Der Start über den Launcher sichert eine bestehende Karriere automatisch. Unter Sicherungen gibt es fünf Spielstände. Die Mod-Ampel prüft Dateien und Spieltypen. Die Spielzeit erfasst Zeit mit aktivierter Mod bei geöffnetem Launcher.
+
+[Handy mit Beispielkarriere ausprobieren](https://misu1998.github.io/kirmes-launcher/#handy)
+
+## Version 1.10.0
 
 - [Fairground Online im Steam-Shop öffnen](https://store.steampowered.com/app/3310530/).
 - Die Bank vergibt Kredite ab 0 € Guthaben. Eigene Betriebe und pünktliche Zahlungen erhöhen das Limit auf bis zu 100.000 €. Bezahle manuell oder per Dauerauftrag. Nach drei versäumten Raten drohen Pfändung und Insolvenz.
-- Kassiere auch an fremden Geschäften. Für das Fahrpult brauchst du den passenden eigenen Betrieb. Mit Technik Plus steht nach zehn Fahrstunden die TÜV-Prüfung an.
+- Kassiere auch an fremden Geschäften. Für das Fahrpult brauchst du den passenden eigenen oder geleasten Betrieb. Mit Technik Plus steht nach zehn Fahrstunden die TÜV-Prüfung an.
 - Plane Schichten und Urlaub, prüfe Betriebsstunden und Verschleiß. Das F5-Handy zeigt dein Ergebnis, anstehende Raten und Störungen.
 - Besucher haben simulierte Budgets. Erst ein weiterer erkannter Kauf am selben Geschäft zählt als Wiederkehr. Die Mod bucht kein Geld vom Karrierekonto ab.
 
