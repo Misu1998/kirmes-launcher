@@ -20,7 +20,11 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-## Neu in 1.9.3
+## Neu in 1.9.4
+
+Über „Deinstallieren“ kannst du einzelne oder alle eigenen Mods und auf Wunsch den Launcher entfernen. Deine Karriere und Sicherungen bleiben erhalten.
+
+Gib deiner Firma im Schaustellerbüro unter Karriere einen eigenen Namen. Unter Sicherungen kannst du nach Bestätigung mit 500 € neu starten. Vorher wird die bisherige Karriere gesichert. Ohne Neustart bleibt dein Kontostand erhalten.
 
 Beim Start erscheint eine kurze Begrüßung passend zur Jahreszeit, zu Halloween oder zu Weihnachten.
 
