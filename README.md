@@ -1,6 +1,6 @@
 # Kirmes Launcher
 
-22 Mods für Fairground Online im Einzelspieler. Kostenlos für Windows x64.
+23 Mods für Fairground Online im Einzelspieler. Kostenlos für Windows x64.
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
@@ -20,11 +20,13 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-## Neu in 1.9.4
+## Neu in 1.9.5
+
+Neue Karrieren starten bei 0 €. Für die erste Wurfbude musst du selbst 350 € kassieren. Deine bestehende Karriere bleibt erhalten. Die neue Mod Besucherverhalten bildet auf gemeinsamen Wegen Paare und Gruppen mit drei bis vier Gästen. Nach einem Update kannst du die neue Mod bei geschlossenem Spiel über „Mod-Paket installieren“ hinzufügen.
 
 Über „Deinstallieren“ kannst du einzelne oder alle eigenen Mods und auf Wunsch den Launcher entfernen. Deine Karriere und Sicherungen bleiben erhalten.
 
-Gib deiner Firma im Schaustellerbüro unter Karriere einen eigenen Namen. Unter Sicherungen kannst du nach Bestätigung mit 500 € neu starten. Vorher wird die bisherige Karriere gesichert. Ohne Neustart bleibt dein Kontostand erhalten.
+Gib deiner Firma im Schaustellerbüro unter Karriere einen eigenen Namen. Unter Sicherungen kannst du nach Bestätigung mit 0 € neu starten. Vorher wird die bisherige Karriere gesichert. Ohne Neustart bleibt dein Kontostand erhalten.
 
 Beim Start erscheint eine kurze Begrüßung passend zur Jahreszeit, zu Halloween oder zu Weihnachten.
 
@@ -35,3 +37,4 @@ Strg + F6 im Launcher schaltet eigene Mods vor dem Spielstart aus und wieder ein
 Mod-Profile, Mod-Check, einzelne Updates und automatische Karrieresicherungen vor künftigen Updates. Im Büro gibt es Teamplanung, Gebrauchtmarkt und neue Kosten im Simulationstag. Das Handy (F5) zeigt Teamnachrichten, Berichte und die Wettervorschau.
 
 [Mod-Galerie](https://misu1998.github.io/kirmes-launcher/#mods) · [Roadmap](https://misu1998.github.io/kirmes-launcher/#roadmap) · [Fehler und Ideen](https://github.com/Misu1998/kirmes-launcher/issues)
+
