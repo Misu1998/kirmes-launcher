@@ -20,6 +20,10 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+## Kirmes Launcher 1.12.1
+
+Im Karrierebanner siehst du die wichtigsten Neuigkeiten zu Erfolgen und Leasing. Die Meldungen wechseln alle drei Sekunden. Mit den Pfeilen und der Pause steuerst du die Anzeige. „Details“ öffnet die aktuelle Meldung. Kleinere Änderungen findest du weiterhin auf der Website.
+
 ## Schausteller-Handy 1.9.1
 
 Rechner, Kalender, Erfolge und Einstellungen haben eigene App-Symbole. Ein roter Punkt am Pokal zeigt, dass du eine Prämie abholen kannst. Unter „Wetter“ findest du weiterhin die Vorhersage für sieben Tage.
