@@ -20,6 +20,10 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+## Schausteller-Handy 1.9.1
+
+Rechner, Kalender, Erfolge und Einstellungen haben eigene App-Symbole. Ein roter Punkt am Pokal zeigt, dass du eine Prämie abholen kannst. Unter „Wetter“ findest du weiterhin die Vorhersage für sieben Tage.
+
 ## Neu in 1.12.0
 
 - F5 → Erfolge oder Schaustellerbüro → Firma. Zehn Geldprämien lassen sich pro Karriere jeweils einmal abholen. Beende vorher deine Schicht. Nur selbst kassierte Einnahmen zählen zur ersten Anschaffung.
