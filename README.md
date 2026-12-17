@@ -2,7 +2,7 @@
 
 22 Mods für Fairground Online im Einzelspieler. Kostenlos für Windows x64.
 
-**[Launcher herunterladen](https://github.com/DrRapster/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://drrapster.github.io/kirmes-launcher/) · [Versionen](https://github.com/DrRapster/kirmes-launcher/releases)
+**[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
 1. Fairground Online einmal in Steam starten und wieder schließen.
 2. ZIP vollständig entpacken und KirmesLauncher.exe öffnen.
