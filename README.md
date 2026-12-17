@@ -20,9 +20,9 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-## Neu in 1.9.6
+## Neu in 1.9.7
 
-Neue Karrieren starten bei 0 €. Für die erste Wurfbude musst du selbst 350 € kassieren. Deine bestehende Karriere bleibt erhalten. Die neue Mod Besucherverhalten bildet auf gemeinsamen Wegen Paare und Gruppen mit drei bis vier Gästen. Nach einem Update kannst du die neue Mod bei geschlossenem Spiel über „Mod-Paket installieren“ hinzufügen.
+Neue Karrieren starten bei 0 €. Für die erste Wurfbude musst du selbst 2.500 € kassieren. Der Break Dance kostet 1.250.000 €, das Riesenrad 2.100.000 € und Turaka 3.800.000 €. Schließe die Kasse für Preisänderungen. Die Wechselgeldhilfe wurde korrigiert und das Zurücksetzen der Karriere hat einen neuen Bestätigungsdialog. Deine bestehende Karriere bleibt erhalten. Die Mod Besucherverhalten bildet auf gemeinsamen Wegen Paare und Gruppen mit drei bis vier Gästen. Nach einem Update kannst du die neue Mod bei geschlossenem Spiel über „Mod-Paket installieren“ hinzufügen.
 
 Über „Deinstallieren“ kannst du einzelne oder alle eigenen Mods und auf Wunsch den Launcher entfernen. Deine Karriere und Sicherungen bleiben erhalten.
 
