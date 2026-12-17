@@ -20,6 +20,14 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+## Neu in 1.10.0
+
+- [Fairground Online im Steam-Shop öffnen](https://store.steampowered.com/app/3310530/).
+- Die Bank vergibt Kredite ab 0 € Guthaben. Eigene Betriebe und pünktliche Zahlungen erhöhen das Limit auf bis zu 100.000 €. Bezahle manuell oder per Dauerauftrag. Nach drei versäumten Raten drohen Pfändung und Insolvenz.
+- Kassiere auch an fremden Geschäften. Für das Fahrpult brauchst du den passenden eigenen Betrieb. Mit Technik Plus steht nach zehn Fahrstunden die TÜV-Prüfung an.
+- Plane Schichten und Urlaub, prüfe Betriebsstunden und Verschleiß. Das F5-Handy zeigt dein Ergebnis, anstehende Raten und Störungen.
+- Besucher haben simulierte Budgets. Erst ein weiterer erkannter Kauf am selben Geschäft zählt als Wiederkehr. Die Mod bucht kein Geld vom Karrierekonto ab.
+
 ## Neu in 1.9.11
 
 Im Schaustellerbüro kaufst du Fahrgeschäfte und Stände jetzt ausschließlich zum regulären Preis. Der Gebrauchtmarkt und seine Tagesangebote entfallen. Bereits gekaufte Betriebe behalten ihren Zustand und ihren ursprünglichen Kaufpreis. Dein Kontostand bleibt erhalten.
