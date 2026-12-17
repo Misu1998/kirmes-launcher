@@ -20,7 +20,9 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-## Neu in 1.9.0
+## Neu in 1.9.1
+
+Strg + F6 im Launcher schaltet eigene Mods vor dem Spielstart aus und wieder ein. Im Spiel pausiert die Taste die Funktionen. In erkannten Steam-Lobbys bleibt die Pause aktiv. MelonLoader und fremde Mods bleiben unverändert.
 
 Mod-Profile, Mod-Check, einzelne Updates und automatische Karrieresicherungen vor künftigen Updates. Im Büro gibt es Teamplanung, Gebrauchtmarkt und neue Kosten im Simulationstag. Das Handy (F5) zeigt Teamnachrichten, Berichte und die Wettervorschau.
 
