@@ -8,6 +8,10 @@
 2. ZIP vollständig entpacken und KirmesLauncher.exe öffnen.
 3. MelonLoader und das Mod-Paket installieren. Im Launcher kannst du einzelne Mods ein- und ausschalten.
 
+## Neu in 1.13.4
+
+Wenn du Personal über Pos1 oder im Schaustellerbüro entlässt, zahlst du 16 Stundenlöhne Abfindung. Der Betrag steht vor der Bestätigung fest. Bei zu wenig Guthaben bleibt der Vertrag bestehen.
+
 ## Neu in 1.13.3
 
 **Für Live-Kasse und Platz brauchst du den Wirtschaftsmod „Kirmesbetrieb“.** Aktiviere zuerst das Schausteller-Handy ab Version 2.0 und danach Kirmesbetrieb. Starte anschließend das Spiel. Unter „Meine Mods“ siehst du, ob die jeweils andere Mod aktiv ist.
