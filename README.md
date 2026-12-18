@@ -8,6 +8,10 @@
 2. ZIP vollständig entpacken und KirmesLauncher.exe öffnen.
 3. MelonLoader und das Mod-Paket installieren. Im Launcher kannst du einzelne Mods ein- und ausschalten.
 
+## Neu in 1.13.2
+
+Im Handy bleiben unter Einstellungen nur die Steuerung und der Wechsel zwischen Hell- und Dunkelmodus. Bereits gespeicherte Anordnungen bleiben erhalten.
+
 ## Neu in 1.13.1
 
 - Aktiviere zuerst das Schausteller-Handy ab 2.0 und dann Kirmesbetrieb. Das Handy funktioniert auch allein. F7 ist frei.
@@ -37,7 +41,7 @@ Rechner, Kalender, Erfolge und Einstellungen haben eigene App-Symbole. Ein roter
 ## Neu in 1.12.0
 
 - F5 → Erfolge oder Schaustellerbüro → Firma. Zehn Geldprämien lassen sich pro Karriere jeweils einmal abholen. Beende vorher deine Schicht. Nur selbst kassierte Einnahmen zählen zur ersten Anschaffung.
-- F5 → Team → Teamchat bietet vorgegebene Fragen. Bank zeigt den Kontoauszug. Unter Einstellungen kannst du die sechs Apps umsortieren und den Hellmodus wählen.
+- F5 → Team → Teamchat bietet vorgegebene Fragen. Bank zeigt den Kontoauszug. Unter Einstellungen kannst du die Steuerung öffnen und zwischen Hell- und Dunkelmodus wechseln.
 - F5 → Wirtschaft → Leasing. Nach 2 % Anzahlung zahlst du 60 Tagesraten zu je 1,2 %. Danach kannst du für 36 % übernehmen, zurückgeben oder um zwölf Raten verlängern. Bei drei aufeinanderfolgenden Ausfällen wird das Geschäft zurückgenommen.
 - Im Büro findest du unter Firma die Konten, Bewerbungen, Prämien, den Festkalender und Gebote für Standplätze. Alle 30 Tage fallen pro Betrieb 25 € Verwaltungskosten an.
 - Der Start über den Launcher sichert eine bestehende Karriere automatisch. Unter Sicherungen gibt es fünf Spielstände. Die Mod-Ampel prüft Dateien und Spieltypen. Die Spielzeit erfasst Zeit mit aktivierter Mod bei geöffnetem Launcher.
