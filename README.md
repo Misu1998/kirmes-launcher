@@ -4,9 +4,13 @@
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
+**Aktuell · Launcher 1.14.1 für Fairground Online 1.1.5** (Steam-Build 27493210)
+
+23 der 25 Mods wurden an die neue Spielversion angepasst. Schließe das Spiel und wähle „Updates prüfen“. Deine Karriere bleibt erhalten. Fremde Mods benötigen gegebenenfalls eigene Updates.
+
 **Neu in 1.14.0** · Neue Karrieren beginnen am Mega Dance. Je 50 selbst kassierte Tickets bringen einen Rufpunkt. Eigene und geleaste Kassen sind unabhängig vom Ruf. Unter 40 % ist auch im eigenen Betrieb Pause. Kaufe Essen und Getränke direkt am Stand. Sobald beide Balken voll sind, erholt sich die Energie. Ab 40 % Energie kannst du weiterarbeiten.
 
-**Beim Update** das Spiel schließen, im Launcher „Updates prüfen“ und nach dem Update „Mod-Paket installieren“ wählen. Entfernte Paket-Mods werden erneut installiert. Deaktivierte Mods bleiben aus.
+**Wenn dir die beiden Mods aus 1.14.0 fehlen,** das Spiel schließen, im Launcher „Updates prüfen“ und nach dem Update „Mod-Paket installieren“ wählen. Entfernte Paket-Mods werden erneut installiert. Deaktivierte Mods bleiben aus.
 
 1. Fairground Online einmal in Steam starten und wieder schließen.
 2. ZIP vollständig entpacken und KirmesLauncher.exe öffnen.
@@ -34,9 +38,8 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 | Taste | Funktion |
 |---|---|
-| F5 | Handy mit 18 Apps · Auf Seite 2 findest du die Wirtschaft. |
+| F5 | Handy mit 19 Apps · Auf Seite 2 findest du die Wirtschaft. |
 | Pos1 | Kirmesbüro |
-
 | F8 | Kontostand, Hunger, Durst und Energie |
 | E am Gastrostand | Speisekarte öffnen |
 | Ende | Live-Wetter |
