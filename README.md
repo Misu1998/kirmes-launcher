@@ -8,6 +8,10 @@
 2. ZIP vollständig entpacken und KirmesLauncher.exe öffnen.
 3. MelonLoader und das Mod-Paket installieren. Im Launcher kannst du einzelne Mods ein- und ausschalten.
 
+## Neu in 1.13.3
+
+**Für Live-Kasse und Platz brauchst du den Wirtschaftsmod „Kirmesbetrieb“.** Aktiviere zuerst das Schausteller-Handy ab Version 2.0 und danach Kirmesbetrieb. Starte anschließend das Spiel. Unter „Meine Mods“ siehst du, ob die jeweils andere Mod aktiv ist.
+
 ## Neu in 1.13.2
 
 Im Handy bleiben unter Einstellungen nur die Steuerung und der Wechsel zwischen Hell- und Dunkelmodus. Bereits gespeicherte Anordnungen bleiben erhalten.
