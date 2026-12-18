@@ -1,8 +1,12 @@
 # Kirmes Launcher
 
-23 Mods für Fairground Online im Einzelspieler. Kostenlos für Windows x64.
+25 Mods für Fairground Online im Einzelspieler. Kostenlos für Windows x64.
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
+
+**Neu in 1.14.0** · Neue Karrieren beginnen am Mega Dance. Je 50 selbst kassierte Tickets bringen einen Rufpunkt. Eigene und geleaste Kassen sind unabhängig vom Ruf. Unter 40 % ist auch im eigenen Betrieb Pause. Kaufe Essen und Getränke direkt am Stand. Sobald beide Balken voll sind, erholt sich die Energie. Ab 40 % Energie kannst du weiterarbeiten.
+
+**Beim Update** das Spiel schließen, im Launcher „Updates prüfen“ und nach dem Update „Mod-Paket installieren“ wählen. Entfernte Paket-Mods werden erneut installiert. Deaktivierte Mods bleiben aus.
 
 1. Fairground Online einmal in Steam starten und wieder schließen.
 2. ZIP vollständig entpacken und KirmesLauncher.exe öffnen.
@@ -33,7 +37,8 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 | F5 | Handy mit 18 Apps · Auf Seite 2 findest du die Wirtschaft. |
 | Pos1 | Kirmesbüro |
 
-| F8 | Kontostand |
+| F8 | Kontostand, Hunger, Durst und Energie |
+| E am Gastrostand | Speisekarte öffnen |
 | Ende | Live-Wetter |
 
 Inoffizielles Fanprojekt. Spiel und Steam sind separat erforderlich. Wetterdaten von [Open-Meteo](https://open-meteo.com/) unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
