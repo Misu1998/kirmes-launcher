@@ -4,17 +4,17 @@
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Launcher 1.14.7 für Fairground Online 1.1.6** (Steam-Build 27522617)
+**Aktuell · Launcher 1.14.8 für Fairground Online 1.1.6** (Steam-Build 27522617)
 
-Alle 25 Mods wurden aktualisiert. Bewerbungen und Personalverwaltung findest du im Spiel unter Pos1. Schließe das Spiel und wähle „Updates prüfen“. Deine Karriere bleibt erhalten. Fremde Mods benötigen gegebenenfalls eigene Updates.
+Öffne den Modkatalog und füge einzelne Mods hinzu. Unter „Meine Mods“ siehst du nur deine aktive Auswahl. Öffne mit Pos1 die Personalverwaltung. Blättere durch Anschreiben und Lebenslauf und vergleiche Erfahrung, Schichtwünsche und Stundenlohn.
 
-**Änderungen in 1.14.7** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.7)
+**Änderungen in 1.14.8** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.8)
 
 **Wenn dir die beiden Mods aus 1.14.0 fehlen,** das Spiel schließen, im Launcher „Updates prüfen“ und nach dem Update „Mod-Paket installieren“ wählen. Entfernte Paket-Mods werden erneut installiert. Deaktivierte Mods bleiben aus.
 
 1. Fairground Online einmal in Steam starten und wieder schließen.
 2. Installiere den [Launcher für Windows](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe) oder entpacke die ZIP vollständig und öffne KirmesLauncher.exe. Das Setup ist nicht digital signiert. Windows kann eine Warnung anzeigen.
-3. MelonLoader und das Mod-Paket installieren. Im Launcher kannst du einzelne Mods ein- und ausschalten.
+3. Installiere MelonLoader im Update-Center. Wähle im Modkatalog einzelne Mods über „Hinzufügen“ aus. „Mod-Paket installieren“ installiert das gesamte Paket.
 
 ## Neu in 1.13.4
 
