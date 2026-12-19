@@ -4,13 +4,13 @@
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.14.13**
+**Aktuell · Kirmes Launcher 1.14.14**
 
-Gib an Tag 1 deinen Firmennamen auf der Startseite ein. Er erscheint auf dem Handy, am Laptop und in deiner fiktiven E-Mail-Adresse. Du siehst alle Geschäfte auf dem Markt. Brauchst du ein DLC, bleiben Kauf und Leasing bis zur Erkennung gesperrt.
+Am Laptop findest du jetzt den **Dienstplan**. Setze dein Team, Reservekräfte oder Aushilfen ein und vergleiche Umsatz und Kosten vor der Zusage. Bei passiven Geschäften änderst du den Mod-Preis über **Laptop → Betriebe → − / +**. Jeder Klick ändert ihn um 0,50 €. Für alle Funktionen bitte Kirmesbetrieb, Schausteller-Handy und Personalverwaltung zusammen aktualisieren.
 
 [Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.14.13** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.13)
+**Änderungen in 1.14.14** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.14)
 
 Im Katalog stehen 24 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
@@ -61,7 +61,7 @@ Rechner, Kalender, Erfolge und Einstellungen haben eigene App-Symbole. Ein roter
 
 - F5 → Erfolge oder Schaustellerbüro → Firma. Zehn Geldprämien lassen sich pro Karriere jeweils einmal abholen. Beende vorher deine Schicht. Nur selbst kassierte Einnahmen zählen zur ersten Anschaffung.
 - F5 → Team → Teamchat bietet vorgegebene Fragen. Bank zeigt den Kontoauszug. Unter Einstellungen kannst du die Steuerung öffnen und zwischen Hell- und Dunkelmodus wechseln.
-- F5 → Wirtschaft → Leasing. Nach 2 % Anzahlung zahlst du 60 Tagesraten zu je 1,2 %. Danach kannst du für 36 % übernehmen, zurückgeben oder um zwölf Raten verlängern. Bei drei aufeinanderfolgenden Ausfällen wird das Geschäft zurückgenommen.
+- F5 → Wirtschaft → Leasing. Nach 2 % Anzahlung zahlst du 60 Monatsraten zu je 1,2 % im Abstand von 30 Spieltagen. Danach kannst du für 36 % übernehmen, zurückgeben oder um zwölf Raten verlängern. Bei drei aufeinanderfolgenden Ausfällen wird das Geschäft zurückgenommen.
 - Im Büro findest du unter Firma die Konten, Bewerbungen, Prämien, den Festkalender und Gebote für Standplätze. Alle 30 Tage fallen pro Betrieb 25 € Verwaltungskosten an.
 - Der Start über den Launcher sichert eine bestehende Karriere automatisch. Unter Sicherungen gibt es fünf Spielstände. Die Mod-Ampel prüft Dateien und Spieltypen. Die Spielzeit erfasst Zeit mit aktivierter Mod bei geöffnetem Launcher.
 

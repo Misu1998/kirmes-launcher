@@ -176,7 +176,7 @@ function team(){
  if(selected>=0)return dossier(selected)
  let rows=tab?staff:apps;return '<div class="tabs">'+btn('Bewerbungen · '+apps.length,'list',tab?'secondary':'primary')+btn('Team · '+staff.length,'staff',tab?'primary':'secondary')+'</div><div class="list compact">'+(rows.map(i=>{let [name,shop,pay,xp,until]=candidates[i];return btn(face(candidates[i][8]??[0,5,12][i])+'<span>'+name+'<small>'+shop+' · '+pay+' €/h · '+xp+' % Erfahrung</small></span><span>'+(tab?(breaks.has(i)?'Pause beenden':'Pause starten'):'Bis Tag '+until+' ›')+'</span>',tab?'break'+i:'read'+i,'card entry')}).join('')||card(tab?'Noch niemand eingestellt.':'Keine offenen Bewerbungen.'))+'</div>'}
 function business(tech){
-return '<div class="businessid">'+(tech?'WARTUNG · ZUSTAND':'PREISE · ÖFFNUNG')+'</div>'+head(tech?'Technik prüfen':'Meine Betriebe')+'<div class="panelgrid">'+shops.map((s,i)=>card((tech&&sourceMail?.title.startsWith('Wartung · '+s.name+' · ')?'<div class="mint">Zur Wartungsmeldung</div>':'')+icon(tech?4:1)+'<h2>'+s.name+'</h2>'+(tech?'<meter max="100" value="'+s.hp+'"></meter><strong class="mint">'+s.hp+' %</strong>'+(s.hp===100?'Wartung abgeschlossen':btn('Warten · '+eur((100-s.hp)*250),'fix'+i,'primary')):'<span class="mint">'+(s.open?'Geöffnet':'Geschlossen')+'</span><strong>'+eur(s.price)+'</strong>'+btn(s.open?'Schließen':'Öffnen','toggle'+i,'primary')+(s.open?'<p>Für Preisänderungen zuerst schließen.</p>':actions(btn('− 0,50 €','minus'+i)+btn('+ 0,50 €','plus'+i)))))).join('')+'</div>'
+return '<div class="businessid">'+(tech?'WARTUNG · ZUSTAND':'PREISE · ÖFFNUNG')+'</div>'+head(tech?'Technik prüfen':'Meine Betriebe')+'<div class="panelgrid">'+shops.map((s,i)=>card((tech&&sourceMail?.title.startsWith('Wartung · '+s.name+' · ')?'<div class="mint">Zur Wartungsmeldung</div>':'')+icon(tech?4:1)+'<h2>'+s.name+'</h2>'+(tech?'<meter max="100" value="'+s.hp+'"></meter><strong class="mint">'+s.hp+' %</strong>'+(s.hp===100?'Wartung abgeschlossen':btn('Warten · '+eur((100-s.hp)*250),'fix'+i,'primary')):'<span class="mint">'+(s.open?'Geöffnet':'Geschlossen')+'</span><strong>'+eur(s.price)+'</strong>'+btn(s.open?'Schließen':'Öffnen','toggle'+i,'primary')+(i!==0?'<p>Preisschild vor Ort</p>':actions(btn('− 0,50 €','minus'+i)+btn('+ 0,50 €','plus'+i)))))).join('')+'</div>'
 }
 let signed=false,bankView='home',timer,extra=0
 const cap=500000,rate=2801
@@ -355,7 +355,7 @@ function run(a){
  else confirmAction={text:name+(hire?' für '+pay+' €/h einstellen?':' absagen?'),fn:()=>{if(hire)staff.push(selected);deliver(name,hire?'Zusage für '+job:'Absage für '+job,hire?'Willkommen im Team! Dein Stundenlohn beträgt '+pay+' €.':'Danke für deine Bewerbung. Leider können wir dir die Stelle nicht anbieten.','',true);apps=apps.filter(j=>j!==selected&&(!hire||candidates[j][1]!==job));selected=-1;tab=hire?1:0;return hire?name+' ist jetzt im Team.':'Absage verschickt.'}}
  }
  if(a.startsWith('toggle'))shop.open=!shop.open
- if(/^(minus|plus)/.test(a)){if(shop.open)msg='Zum Ändern zuerst schließen.';else shop.price=Math.min(2000,Math.max(50,shop.price+(a.startsWith('plus')?50:-50)))}
+ if(/^(minus|plus)/.test(a)){if(shop.name==='Ringewerfen'){shop.price=Math.min(600,Math.max(150,shop.price+(a.startsWith('plus')?50:-50)));msg='Mod-Preis · '+eur(shop.price)}}
  if(a.startsWith('fix')&&shop.hp<100){let c=(100-shop.hp)*250;if(cash<c)msg='Guthaben reicht nicht.';else confirmAction={text:shop.name+' für '+eur(c)+' warten?',fn:()=>{book('Wartung · '+shop.name,c);costs+=c;shop.hp=100;return 'Wartung abgeschlossen.'}}}
 
  if(a==='latest')sourceMail=null
@@ -413,6 +413,7 @@ function openPlan(marketRequested){
   }else if(ready)syncPlan()
 }
 function syncPlan(){
+  frame.contentWindow.postMessage({type:'ring-price',cents:shops[0].price},location.origin==='null'?'*':location.origin)
   frame.contentWindow.postMessage(wantMarket?'market':'plan',location.origin==='null'?'*':location.origin)
   wantMarket=false
 }
