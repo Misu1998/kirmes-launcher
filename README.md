@@ -4,16 +4,16 @@
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Launcher 1.14.1 für Fairground Online 1.1.5** (Steam-Build 27493210)
+**Aktuell · Launcher 1.14.7 für Fairground Online 1.1.6** (Steam-Build 27522617)
 
-23 der 25 Mods wurden an die neue Spielversion angepasst. Schließe das Spiel und wähle „Updates prüfen“. Deine Karriere bleibt erhalten. Fremde Mods benötigen gegebenenfalls eigene Updates.
+Alle 25 Mods wurden aktualisiert. Bewerbungen und Personalverwaltung findest du im Spiel unter Pos1. Schließe das Spiel und wähle „Updates prüfen“. Deine Karriere bleibt erhalten. Fremde Mods benötigen gegebenenfalls eigene Updates.
 
-**Neu in 1.14.0** · Neue Karrieren beginnen am Mega Dance. Je 50 selbst kassierte Tickets bringen einen Rufpunkt. Eigene und geleaste Kassen sind unabhängig vom Ruf. Unter 40 % ist auch im eigenen Betrieb Pause. Kaufe Essen und Getränke direkt am Stand. Sobald beide Balken voll sind, erholt sich die Energie. Ab 40 % Energie kannst du weiterarbeiten.
+**Änderungen in 1.14.7** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.7)
 
 **Wenn dir die beiden Mods aus 1.14.0 fehlen,** das Spiel schließen, im Launcher „Updates prüfen“ und nach dem Update „Mod-Paket installieren“ wählen. Entfernte Paket-Mods werden erneut installiert. Deaktivierte Mods bleiben aus.
 
 1. Fairground Online einmal in Steam starten und wieder schließen.
-2. ZIP vollständig entpacken und KirmesLauncher.exe öffnen.
+2. Installiere den [Launcher für Windows](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe) oder entpacke die ZIP vollständig und öffne KirmesLauncher.exe. Das Setup ist nicht digital signiert. Windows kann eine Warnung anzeigen.
 3. MelonLoader und das Mod-Paket installieren. Im Launcher kannst du einzelne Mods ein- und ausschalten.
 
 ## Neu in 1.13.4
@@ -86,13 +86,13 @@ Die zusätzliche Musik-Mod und die Musiksteuerung im F5-Handy entfallen. Nutze d
 
 ## Karriere
 
-Neue Karrieren starten bei 0 €. Für die erste Wurfbude musst du selbst 2.500 € kassieren. Der Mega Dance kostet 1.250.000 €, das Riesenrad 2.100.000 € und Turaka 3.800.000 €. Schließe die Kasse für Preisänderungen. Die Wechselgeldhilfe wurde korrigiert und das Zurücksetzen der Karriere hat einen neuen Bestätigungsdialog. Deine bestehende Karriere bleibt erhalten. Die Mod Besucherverhalten bildet auf gemeinsamen Wegen Paare und Gruppen mit drei bis vier Gästen. Nach einem Update kannst du die neue Mod bei geschlossenem Spiel über „Mod-Paket installieren“ hinzufügen.
+Neue Karrieren starten mit 100 €. Kassiere Tickets, baue Ruf auf und kaufe eigene Betriebe. Spielstände wie Ringewerfen bringen passive Einnahmen. In der Personalverwaltung unter Pos1 kannst du Bewerbungen lesen und Mitarbeiter einstellen. Der Geschäftstag endet nach 60 aktiven Minuten in Kompakt oder 120 in Realistisch. Im Büro kannst du den Tagesabschluss auch früher auslösen.
 
 Über „Deinstallieren“ kannst du einzelne oder alle eigenen Mods und auf Wunsch den Launcher entfernen. Deine Karriere und Sicherungen bleiben erhalten.
 
 Gib deiner Firma im Schaustellerbüro unter Karriere einen eigenen Namen. Mit dem goldenen Button „Karriere zurücksetzen“ neben „Karriere sichern“ oder oben im Büro kannst du nach Bestätigung mit 0 € neu starten. Vorher wird die bisherige Karriere gesichert. Ohne Neustart bleibt dein Kontostand erhalten.
 
-Beim Start erscheint eine kurze Begrüßung passend zur Jahreszeit, zu Halloween oder zu Weihnachten.
+Der Ladebildschirm zeigt den Fortschritt mit einem Riesenrad. Das Motiv im Launcher wechselt automatisch nach Jahreszeit.
 
 Das Handy öffnet sich ausschließlich mit F5. Pos1 bleibt dem Kirmesbüro vorbehalten.
 
