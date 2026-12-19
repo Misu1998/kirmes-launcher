@@ -1,16 +1,18 @@
 # Kirmes Launcher
 
-25 Mods für Fairground Online im Einzelspieler. Kostenlos für Windows x64.
+24 Mods für Fairground Online im Einzelspieler. Kostenlos für Windows x64.
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Launcher 1.14.8 für Fairground Online 1.1.6** (Steam-Build 27522617)
+**Aktuell · Kirmes Launcher 1.14.13**
 
-Öffne den Modkatalog und füge einzelne Mods hinzu. Unter „Meine Mods“ siehst du nur deine aktive Auswahl. Öffne mit Pos1 die Personalverwaltung. Blättere durch Anschreiben und Lebenslauf und vergleiche Erfahrung, Schichtwünsche und Stundenlohn.
+Gib an Tag 1 deinen Firmennamen auf der Startseite ein. Er erscheint auf dem Handy, am Laptop und in deiner fiktiven E-Mail-Adresse. Du siehst alle Geschäfte auf dem Markt. Brauchst du ein DLC, bleiben Kauf und Leasing bis zur Erkennung gesperrt.
 
-**Änderungen in 1.14.8** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.8)
+[Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Wenn dir die beiden Mods aus 1.14.0 fehlen,** das Spiel schließen, im Launcher „Updates prüfen“ und nach dem Update „Mod-Paket installieren“ wählen. Entfernte Paket-Mods werden erneut installiert. Deaktivierte Mods bleiben aus.
+**Änderungen in 1.14.13** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.13)
+
+Im Katalog stehen 24 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
 1. Fairground Online einmal in Steam starten und wieder schließen.
 2. Installiere den [Launcher für Windows](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe) oder entpacke die ZIP vollständig und öffne KirmesLauncher.exe. Das Setup ist nicht digital signiert. Windows kann eine Warnung anzeigen.
@@ -38,8 +40,9 @@ Ab Version 1.8 prüft der Launcher beim Start die signierte Versionsliste über 
 
 | Taste | Funktion |
 |---|---|
-| F5 | Handy mit 19 Apps · Auf Seite 2 findest du die Wirtschaft. |
-| Pos1 | Kirmesbüro |
+| F5 | Handy öffnen und schließen |
+| F7 | Wirtschaft ohne Handy öffnen |
+| Pos1 | Laptop an der Wohnwagentür öffnen und schließen |
 | F8 | Kontostand, Hunger, Durst und Energie |
 | E am Gastrostand | Speisekarte öffnen |
 | Ende | Live-Wetter |
@@ -90,7 +93,7 @@ Neue Karrieren starten mit 100 €. Kassiere Tickets, baue Ruf auf und kaufe eig
 
 Über „Deinstallieren“ kannst du einzelne oder alle eigenen Mods und auf Wunsch den Launcher entfernen. Deine Karriere und Sicherungen bleiben erhalten.
 
-Gib deiner Firma im Schaustellerbüro unter Karriere einen eigenen Namen. Mit dem goldenen Button „Karriere zurücksetzen“ neben „Karriere sichern“ oder oben im Büro kannst du nach Bestätigung mit 0 € neu starten. Vorher wird die bisherige Karriere gesichert. Ohne Neustart bleibt dein Kontostand erhalten.
+Gib deiner Firma an Tag 1 auf der Startseite einen Namen. Spätere Änderungen sind unter **Karriere → Verwalten** möglich. Über **Karriere zurücksetzen** kannst du nach Bestätigung mit 100 € neu starten. Vorher wird die bisherige Karriere gesichert.
 
 Der Ladebildschirm zeigt den Fortschritt mit einem Riesenrad. Das Motiv im Launcher wechselt automatisch nach Jahreszeit.
 
