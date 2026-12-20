@@ -4,11 +4,13 @@
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.14.23**
+**Aktuell · Kirmes Launcher 1.14.24**
+
+**Schausteller-Handy & Laptop 2.3.50** · Mit F5 öffnest du das Handy. Im Ring vor der Wohnwagentür öffnest du mit Pos1 den Laptop.
 
 **Kirmeswache 1.0.14** · Alle Kameras behalten ihren Standort und Blickwinkel. Bei SkySpin und Starlight siehst du die Fahrt von der Seite. Mega Dance, Pinball und Rotator haben neue Bildausschnitte.
 
-Mit Kirmeswache siehst du sechs Livebilder am Fahrpult. Klicke ein Bild zum Vergrößern an. Am Wohnwagen öffnest du mit Pos1 den Laptop und wählst „Sicherheit“ für zwölf Platzkameras. Die Laptop-App benötigt das Schausteller-Handy.
+Mit Kirmeswache siehst du sechs Livebilder am Fahrpult. Klicke ein Bild zum Vergrößern an. Die zwölf Platzkameras findest du am Laptop unter „Sicherheit“. Aktiviere dafür Kirmeswache und „Schausteller-Handy & Laptop“.
 
 Nach einem Update findest du Kirmeswache im Modkatalog unter „Hinzufügen“. Unter **Einstellungen → Kirmeswache** wählst du für Übersicht und Einzelbild die Automatik oder eine feste Auflösung bis 4K.
 
@@ -28,7 +30,7 @@ Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen.
 
 [Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.14.23** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.23)
+**Änderungen in 1.14.24** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.24)
 
 Im Katalog stehen 25 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
@@ -42,7 +44,7 @@ Wenn du Personal über Pos1 oder im Schaustellerbüro entlässt, zahlst du 16 St
 
 ## Neu in 1.13.3
 
-**Für Live-Kasse und Platz brauchst du den Wirtschaftsmod „Kirmesbetrieb“.** Aktiviere zuerst das Schausteller-Handy ab Version 2.0 und danach Kirmesbetrieb. Starte anschließend das Spiel. Unter „Meine Mods“ siehst du, ob die jeweils andere Mod aktiv ist.
+**Für Live-Kasse und Platz brauchst du den Wirtschaftsmod „Kirmesbetrieb“.** Aktiviere zuerst die Mod „Schausteller-Handy & Laptop“ ab Version 2.0 und danach Kirmesbetrieb. Starte anschließend das Spiel. Unter „Meine Mods“ siehst du, ob die jeweils andere Mod aktiv ist.
 
 ## Neu in 1.13.2
 
@@ -50,7 +52,7 @@ Im Handy bleiben unter Einstellungen nur die Steuerung und der Wechsel zwischen 
 
 ## Neu in 1.13.1
 
-- Aktiviere zuerst das Schausteller-Handy ab 2.0 und dann Kirmesbetrieb. Das Handy funktioniert auch allein. F7 ist frei.
+- Aktiviere zuerst die Mod „Schausteller-Handy & Laptop“ ab 2.0 und dann Kirmesbetrieb. Das Handy funktioniert auch allein. F7 ist frei.
 - F5 → Einstellungen → Steuerung erklärt alle Tasten und Apps. Im Schaustellerbüro gibt es dazu eine anklickbare Vorschau.
 - Ein Kredit zur Zeit und zehn einmalige Erfolgsprämien von 500 bis 50.000 €.
 
