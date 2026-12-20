@@ -4,7 +4,9 @@
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.14.16**
+**Aktuell · Kirmes Launcher 1.14.17**
+
+Am Wohnwagen öffnest du den Laptop mit **Pos1**. Wähle **Dienstplan** oder **Markt** direkt über den Apps. **Desktop** und **×** führen zurück zur Übersicht. Die Leasing-Kachel öffnet die Vertragsansicht.
 
 Offene Kredit- und Leasingraten werden automatisch eingezogen. Standgebühren für Touren sind ab Anreise fällig. Was du schon bezahlt hast, wird übersprungen.
 
@@ -16,7 +18,7 @@ Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen.
 
 [Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.14.16** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.16)
+**Änderungen in 1.14.17** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.17)
 
 Im Katalog stehen 24 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
