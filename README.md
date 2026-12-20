@@ -4,7 +4,9 @@
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.14.22**
+**Aktuell · Kirmes Launcher 1.14.23**
+
+**Kirmeswache 1.0.14** · Alle Kameras behalten ihren Standort und Blickwinkel. Bei SkySpin und Starlight siehst du die Fahrt von der Seite. Mega Dance, Pinball und Rotator haben neue Bildausschnitte.
 
 Mit Kirmeswache siehst du sechs Livebilder am Fahrpult. Klicke ein Bild zum Vergrößern an. Am Wohnwagen öffnest du mit Pos1 den Laptop und wählst „Sicherheit“ für zwölf Platzkameras. Die Laptop-App benötigt das Schausteller-Handy.
 
@@ -26,7 +28,7 @@ Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen.
 
 [Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.14.22** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.22)
+**Änderungen in 1.14.23** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.23)
 
 Im Katalog stehen 25 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
