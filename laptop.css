@@ -12,16 +12,42 @@ header nav { flex-wrap:wrap; row-gap:6px }
 #desk-reset:hover { text-decoration:underline }
 #desk-view { border-radius:14px; overflow:auto; background:#060f19; position:relative }
 #laptop { container:desk / inline-size; width:100%; aspect-ratio:1672/941 }
-#planning iframe { display:block; width:100%; height:clamp(520px,76dvh,820px); border:0 }
+/* These layers share the actual screen, including in enlarged mode. */
+#desk-layers { position:absolute; inset:0 auto auto 0; width:1226px; height:715px; transform-origin:top left; pointer-events:none; z-index:3; overflow:hidden; color-scheme:normal }
+#planning,#desk-dialogs { position:absolute; inset:0; pointer-events:auto; background:#102338; overflow:hidden }
+#desk-layers [hidden] { display:none!important }
+#planning { display:grid; grid-template-rows:68px minmax(0,1fr) }
+#planning .appbar { display:flex; align-items:center; gap:12px; padding:0 20px; border-bottom:2px solid #67f8d7; color:#f5f8ff; background:#102338; font:24px/1.2 "Segoe UI",sans-serif }
+#desk-app-title { margin-right:auto }
+#planning button { color:#fff; font:600 19px/1.2 "Segoe UI",sans-serif; background:#1b3347; border:1px solid #52738a; border-radius:9px; padding:10px 20px; cursor:pointer }
+@media(max-width:700px) {
+  #planning .appbar { justify-content:center }
+  #desk-app-title { margin-right:12px; font-size:22px }
+  #planning #desk-back { font-size:23px }
+}
+#planning #desk-close { font-size:26px; padding:5px 15px }
+#planning button:is(:hover,:focus-visible) { background:#67f8d7; color:#102338 }
+#planning iframe { display:block; width:100%; height:100%; border:0; min-height:0 }
+#planning[aria-busy=true] iframe { visibility:hidden }
+#desk-dialogs { display:grid; place-items:center; background:#041323aa; z-index:1 }
+#desk-dialogs:has(.lightDemo input:active) { background:none }
+#desk-dialogs dialog { margin:0; position:relative; inset:auto; max-width:94%; max-height:94%; overscroll-behavior:contain; overflow:auto; box-shadow:0 12px 50px #0007 }
+#desk-dialogs dialog[open] { display:block }
+#desk-dialogs dialog:not([open]) { display:none }
+#desk-dialogs #weatherBox { width:540px; font-size:17px }
+#desk-dialogs #weatherBox h2 { font-size:25px }
+#desk-dialogs #weatherBox p { font-size:15px; margin:10px 0 }
+#desk-motion { width:43px; padding-inline:0; font-weight:700; font-size:16px }
+#desk-confirm p { color:#c1d5e5; font:18px/1.5 "Segoe UI",sans-serif }
 #buero #desk-hint { color:#86efda; font-size:15px; margin:10px 0 0; max-width:none }
-#desk-confirm { max-width:min(94vw,440px); background:#102338; border:1px solid #507489; border-radius:18px; color:white; padding:22px }
+#desk-confirm { width:500px; background:#102338; border:1px solid #507489; border-radius:18px; color:white; padding:22px }
 #desk-confirm h3 { margin:0 }
-#desk-confirm::backdrop { background:#041323cb }
+
 #office-demo.big { position:fixed; inset:0; z-index:1000; background:#07121f; padding:12px; display:flex; flex-direction:column }
 body:has(#office-demo.big) { overflow:hidden }
 .big #desk-view { flex:1; min-height:0; display:grid; align-items:center }
 .big #laptop { width:min(100%,calc((100dvh - 120px)*1.7768)); margin:auto }
-.big #planning,.big #planning iframe { height:100% }
+
 @media(max-width:850px) {
   #buero { margin-inline:-3vw }
   #laptop { min-width:820px }
@@ -36,8 +62,8 @@ body:has(#office-demo.big) { overflow:hidden }
 @media(max-width:400px) { header nav { column-gap:12px } }
 footer .credits { flex-basis:100%; line-height:1.6 }
 /* Wetter */
-#weatherBox{border:1px solid #477385;border-radius:20px;background:#102338;color:#eff8ff;padding:22px;width:min(440px,94vw);max-height:91dvh;overflow:auto;box-shadow:0 12px 70px #0008;font:15px/1.35 "Segoe UI",sans-serif;text-align:left;box-sizing:border-box}
-#weatherBox::backdrop{background:#020c19bb;backdrop-filter:blur(4px)}
+#weatherBox{border:1px solid #477385;border-radius:20px;background:#102338;color:#eff8ff;padding:22px;width:440px;overflow:auto;box-shadow:0 12px 70px #0008;font:15px/1.35 "Segoe UI",sans-serif;text-align:left;box-sizing:border-box}
+
 #weatherBox .x{float:right;padding:0 10px;font-size:23px}
 #weatherBox .wxlabel{font-size:11px;color:#75f7d8;letter-spacing:1px}
 #weatherBox h2{font-size:24px;margin:12px 0 16px;overflow-wrap:anywhere}
@@ -51,4 +77,4 @@ footer .credits { flex-basis:100%; line-height:1.6 }
 #weatherBox .week div{display:grid;grid-template-columns:1fr .4fr .8fr;border-bottom:1px solid #34516b;padding:7px 2px}
 #weatherBox .week b{text-align:right}
 #weatherBox [role=status]{color:#ffdc94}#weatherBox .options{margin:12px 0}
-#weatherBox .tz{display:flex;align-items:center;gap:8px;cursor:pointer}#weatherBox .tz input{width:18px;height:18px;accent-color:#66f3d9}#weatherBox .zone{color:#7dffdb}#weatherBox .lightDemo{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px;padding:10px 0;color:#ffe1a1}#weatherBox output{grid-column:1/-1}#weatherBox .lightDemo input{padding:0;accent-color:#72ffdb}#weatherBox .lightDemo button{font-size:12px;padding:6px}#weatherBox:has(.lightDemo input:active){opacity:.19}#weatherBox:has(.lightDemo input:active)::backdrop{background:none;backdrop-filter:none}
+#weatherBox .tz{display:flex;align-items:center;gap:8px;cursor:pointer}#weatherBox .tz input{width:18px;height:18px;accent-color:#66f3d9}#weatherBox .zone{color:#7dffdb}#weatherBox .lightDemo{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px;padding:10px 0;color:#ffe1a1}#weatherBox output{grid-column:1/-1}#weatherBox .lightDemo input{padding:0;accent-color:#72ffdb}#weatherBox .lightDemo button{font-size:12px;padding:6px}#weatherBox:has(.lightDemo input:active){opacity:.19}

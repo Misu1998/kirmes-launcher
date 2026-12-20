@@ -5,7 +5,7 @@
 
 .gallery{margin:48px 0;padding:clamp(16px,4vw,40px);background:#0d2030;border:1px solid #335466;border-radius:20px}.controls{display:flex;gap:8px;margin:18px 0}select,button{background:#19364a;color:white;font:inherit;border:1px solid #51808e;border-radius:10px;padding:10px;cursor:pointer}select{flex:1;min-width:0}.controls button{width:48px;color:#65f4d4}button:hover{background:#25576c}.slide img{width:100%;height:auto;display:block}.slide p{max-width:740px}.title,.gallery h2{font-size:clamp(23px,3vw,34px);line-height:1.15;margin:12px 0 20px}a.d{text-align:center}
 .downloads{display:flex;flex-wrap:wrap;gap:12px;margin:13px 0 3px}.downloads a.d{margin:0;display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:15px 19px;font-size:16px;line-height:1.45}.downloads a.shop{background:#153552;border:1px solid #639bbf;color:#e3f5ff;gap:10px}.downloads a.shop:hover{background:#204b6d}.downloads a:focus-visible{outline:3px solid #ffbd80;outline-offset:4px}@media(max-width:600px){.downloads a.d{width:100%}}</style>
-<link rel="stylesheet" href="laptop.css">
+<link rel="stylesheet" href="laptop.css?v=display3">
 <main><header><b><span>✳</span> Kirmes Launcher</b><nav aria-label="Hauptmenü"><a href="#news">News</a><a href="#modi">Modi</a><a href="#handy">Handy</a><a href="#buero">Laptop</a><a href="https://github.com/Misu1998/kirmes-launcher/releases">Versionen ↗</a></nav></header><aside id="compat" aria-label="Spielversion prüfen">
   <div>
     <strong role="status" id="compat-status">Passt das Mod-Paket zur aktuellen Spielversion?</strong>
@@ -694,24 +694,37 @@ function flip(second){home.classList.toggle('second',second);q('.flip').textCont
     <div class="office-bar" role="group" aria-label="Laptop bedienen">
       <button type="button" id="desk-home" aria-pressed="true">Büro</button>
       <button type="button" id="desk-plan" aria-pressed="false">Dienstplan</button>
-      <button type="button" id="desk-market">Markt</button>
+      <button type="button" id="desk-market" aria-pressed="false">Markt</button>
       <button type="button" id="desk-size" aria-pressed="false">Vergrößern</button>
+      <button type="button" id="desk-motion" title="Bewegung pausieren" aria-label="Bewegung pausieren">Ⅱ</button>
       <button type="button" id="desk-reset">Zurücksetzen</button>
     </div>
     <div id="desk-view">
-      <div id="laptop" aria-label="Laptop im Wohnwagen"></div>
-      <div id="planning" hidden></div>
+      <div id="laptop" aria-label="Laptop im Wohnwagen">
+        <div id="desk-layers">
+          <div id="planning" hidden>
+            <div class="appbar">
+              <strong id="desk-app-title">Dienstplan</strong>
+              <button type="button" id="desk-back">‹ Desktop</button>
+              <button type="button" id="desk-close" aria-label="App schließen">×</button>
+            </div>
+          </div>
+          <div id="desk-dialogs" hidden>
+            <dialog id="desk-confirm" aria-labelledby="reset-title">
+              <h3 id="reset-title">Laptop zurücksetzen?</h3>
+              <p>Damit setzt du das Büro und den gespeicherten Dienstplan samt Markt auf die Beispieldaten zurück. Das Handy bleibt unverändert.</p>
+              <form method="dialog"><button value="cancel" autofocus>Abbrechen</button> <button value="reset">Laptop zurücksetzen</button></form>
+            </dialog>
+          </div>
+        </div>
+      </div>
     </div>
     <p id="desk-hint">Tipp · Klicke auf deinen Firmennamen, um ihn zu ändern.</p>
   </div>
   <p class="office-info">Du spielst mit Beispieldaten. Handy, Büro und Schichtplanung haben eigene Spielstände. Der Markt gehört zum Dienstplan. Nur der Dienstplan mit Markt wird in diesem Browser gespeichert. Deine Karriere im Spiel bleibt unverändert. <a href="datenschutz.html#vorschau" target="_blank" rel="noopener noreferrer">Speichern und Löschen im Browser ↗</a></p>
-  <dialog id="desk-confirm">
-    <h3>Laptop zurücksetzen?</h3>
-    <p>Damit setzt du das Büro und den gespeicherten Dienstplan samt Markt auf die Beispieldaten zurück. Das Handy bleibt unverändert.</p>
-    <form method="dialog"><button value="cancel" autofocus>Abbrechen</button> <button value="reset">Laptop zurücksetzen</button></form>
-  </dialog>
+
 </section>
-<script defer src="laptop.js"></script>
+<script defer src="laptop.js?v=display3"></script>
 
 <article><div><small>01 · Einrichtung</small><h2>Spiel vorbereiten</h2><p>Installiere Steam und die gekaufte Steam-Version von Fairground Online. Starte das Spiel einmal über Steam und schließe es. Öffne KirmesLauncher-Setup.exe und wähle einen leeren Ordner außerhalb des Spiels. Für das Setup brauchst du Microsoft Edge WebView2. Windows kann beim Start warnen, weil die Datei nicht digital signiert ist.</p></div>
 <div><small>02 · Spielstart</small><h2>Mods auswählen</h2><p>Das Setup lässt den Spielordner unverändert. Erst auf deine Auswahl im Launcher hin werden MelonLoader und Mods separat im Spielordner eingerichtet. Im Einzelspieler öffnet <kbd>F5</kbd> das Handy und <kbd>Pos1</kbd> das Kirmesbüro.</p></div>
