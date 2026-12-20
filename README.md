@@ -4,7 +4,11 @@
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.14.17**
+**Aktuell · Kirmes Launcher 1.14.19**
+
+Das Navi prüft die Strecke zwischen den weißen Riesenrädern. Bei einer Sperre sucht es einen Umweg und behält dein Ziel bei.
+
+Kasse und Assistenz haben pro Geschäft dieselbe Rufstufe. Bei Maze Palace gibt es nur Assistenz. Das Fahrpult braucht Eigentum oder laufendes Leasing.
 
 Am Wohnwagen öffnest du den Laptop mit **Pos1**. Wähle **Dienstplan** oder **Markt** direkt über den Apps. **Desktop** und **×** führen zurück zur Übersicht. Die Leasing-Kachel öffnet die Vertragsansicht.
 
@@ -12,13 +16,13 @@ Offene Kredit- und Leasingraten werden automatisch eingezogen. Standgebühren f�
 
 Bei aktivem Finanzamt werden alle sieben Spieltage 10 % des positiven Betriebsgewinns fällig. Zahlst du vorab, beginnen die sieben Tage von vorn.
 
-Bei Valhalla brauchst du das passende DLC und Ruf 80. Bei Sound Express und Pinball gilt jeweils Ruf 25 und das zugehörige DLC. Der Kassenhinweis zeigt, was noch fehlt. [Kassenhinweise ausprobieren](https://misu1998.github.io/kirmes-launcher/kasse.html)
+Bei Valhalla brauchst du das passende DLC und Ruf 80. Bei Sound Express und Pinball gilt jeweils Ruf 25 und das zugehörige DLC. [Klemmbretter ausprobieren](https://misu1998.github.io/kirmes-launcher/kasse.html)
 
 Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen. Bei passiven Geschäften änderst du den Preis unter **Betriebe → Mod-Preis** in 50-Cent-Schritten.
 
 [Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.14.17** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.17)
+**Änderungen in 1.14.19** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.19)
 
 Im Katalog stehen 24 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
@@ -79,7 +83,7 @@ Rechner, Kalender, Erfolge und Einstellungen haben eigene App-Symbole. Ein roter
 
 - [Fairground Online im Steam-Shop öffnen](https://store.steampowered.com/app/3310530/).
 - Die Bank vergibt Kredite ab 0 € Guthaben. Eigene Betriebe und pünktliche Zahlungen erhöhen das Limit auf bis zu 100.000 €. Zahle vorab oder lass offene Raten am Tagesende abbuchen. Nach drei versäumten Raten drohen Pfändung und Insolvenz.
-- Kassiere auch an fremden Geschäften. Für das Fahrpult brauchst du den passenden eigenen oder geleasten Betrieb. Mit Technik Plus steht nach zehn Fahrstunden die TÜV-Prüfung an.
+- Übernimm an fremden Geschäften die angebotenen Kassen- und Assistenzjobs. Für das Fahrpult brauchst du den passenden eigenen oder geleasten Betrieb. Mit Technik Plus steht nach zehn Fahrstunden die TÜV-Prüfung an.
 - Plane Schichten und Urlaub, prüfe Betriebsstunden und Verschleiß. Das F5-Handy zeigt dein Ergebnis, anstehende Raten und Störungen.
 - Besucher haben simulierte Budgets. Erst ein weiterer erkannter Kauf am selben Geschäft zählt als Wiederkehr. Die Mod bucht kein Geld vom Karrierekonto ab.
 
