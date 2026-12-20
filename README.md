@@ -1,10 +1,14 @@
 # Kirmes Launcher
 
-24 Mods für Fairground Online im Einzelspieler. Kostenlos für Windows x64.
+25 Mods für Fairground Online im Einzelspieler. Kostenlos für Windows x64.
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.14.19**
+**Aktuell · Kirmes Launcher 1.14.22**
+
+Mit Kirmeswache siehst du sechs Livebilder am Fahrpult. Klicke ein Bild zum Vergrößern an. Am Wohnwagen öffnest du mit Pos1 den Laptop und wählst „Sicherheit“ für zwölf Platzkameras. Die Laptop-App benötigt das Schausteller-Handy.
+
+Nach einem Update findest du Kirmeswache im Modkatalog unter „Hinzufügen“. Unter **Einstellungen → Kirmeswache** wählst du für Übersicht und Einzelbild die Automatik oder eine feste Auflösung bis 4K.
 
 Das Navi prüft die Strecke zwischen den weißen Riesenrädern. Bei einer Sperre sucht es einen Umweg und behält dein Ziel bei.
 
@@ -22,9 +26,9 @@ Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen.
 
 [Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.14.19** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.19)
+**Änderungen in 1.14.22** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.22)
 
-Im Katalog stehen 24 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
+Im Katalog stehen 25 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
 1. Fairground Online einmal in Steam starten und wieder schließen.
 2. Installiere den [Launcher für Windows](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe) oder entpacke die ZIP vollständig und öffne KirmesLauncher.exe. Das Setup ist nicht digital signiert. Windows kann eine Warnung anzeigen.
