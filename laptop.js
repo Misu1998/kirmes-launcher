@@ -6,7 +6,7 @@ const screenEl=root.querySelector('#screen'),titles=['Übersicht','Betriebe','Pe
 const paths=['M3 10L12 3 21 10V21H14V14H10V21H3Z','M3 10V21H21V10M2 9L5 3H19L22 9Q20 14 17 10Q14 14 12 10Q9 14 7 10Q4 14 2 9M7 21V15H12V21','M2 21V18Q2 13 9 13T16 18V21M6 7A3 3 0 1 1 12 7A3 3 0 1 1 6 7M16 4Q22 7 16 10M18 14Q23 15 22 21','M2 9L12 3 22 9ZM3 21H21M5 18V12M10 18V12M14 18V12M19 18V12','M21 5L16 10 14 8 19 3Q10 1 11 11L3 18Q1 23 6 21L14 13Q23 14 21 5Z','M3 5H21V21H3ZM7 3V7M17 3V7M3 10H21M8 15H10M14 15H16','M12 2A9 9 0 1 1 11.99 2M12 2V20M3 11H21M6 5L18 17M6 17L18 5M6 22L12 11 18 22M3 22H21']
 paths.push('M2 5H22V19H2ZM2 6L12 13 22 6')
 const icon=i=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+paths[i]+'"/></svg>',eur=n=>(n/100).toLocaleString('de-DE',{style:'currency',currency:'EUR'}),btn=(label,action,c='secondary')=>'<button class="'+c+'" data-act="'+action+'">'+label+'</button>',row=(a,b,c='')=>'<div class="row '+c+'"><span>'+a+'</span><strong>'+b+'</strong></div>',card=s=>'<div class="card">'+s+'</div>',actions=s=>'<div class="actions">'+s+'</div>',head=s=>'<h1>'+s+'</h1>'
-const candidates=[['Lea Winter','Ringewerfen',18,92,3],['Finn Berger','Mega Dance',21,85,4],['Mia Sommer','Ringewerfen',17,72,5]]
+const candidates=[['Lea Winter','Ringe der Karibik',18,92,3],['Finn Berger','Mega Dance',21,85,4],['Mia Sommer','Ringe der Karibik',17,72,5]]
 let page,day,cash,debt,staff,apps,shops,report,ledger,selected,cv,tab,closed,confirmAction,paid
 let letters=[],folder=0,opened=null,writeTo=null
 const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -91,7 +91,7 @@ function displayNote(){
  clearTimeout(noteTimer);noteTimer=setTimeout(hideNote,5200)
 }
 function hideNote(){clearTimeout(noteTimer);notice=null;screenEl.querySelector('.notice')?.remove()}
-function reset(){extra=0;candidates.length=3;page=0;day=2;cash=109185;debt=247289;staff=[];apps=[0,1,2];shops=[{name:'Ringewerfen',price:300,hp:96,open:true},{name:'Mega Dance',price:450,hp:87,open:false}];report={n:1,sales:47750,cost:2664,rate:2801,balance:cash,change:0};ledger=[];paid=0;closed=cv=false;selected=-1;tab=0;confirmAction=null;initPost()}
+function reset(){extra=0;candidates.length=3;page=0;day=2;cash=109185;debt=247289;staff=[];apps=[0,1,2];shops=[{name:'Ringe der Karibik',price:300,hp:96,open:true},{name:'Mega Dance',price:450,hp:87,open:false}];report={n:1,sales:47750,cost:2664,rate:2801,balance:cash,change:0};ledger=[];paid=0;closed=cv=false;selected=-1;tab=0;confirmAction=null;initPost()}
 function overview(){
  let r=report
  return '<div class="businessid">BETRIEBSÜBERSICHT · TAG '+day+'</div>'+head(safe(company))+'<div class="panelgrid">'+card('Spielkonto<strong class="mint">'+eur(cash)+'</strong>'+row('Offene Kredite',eur(debt))+row('Gewinn an Tag '+r.n,eur(r.sales-r.cost)))+card('Geöffnete Betriebe<strong>'+shops.filter(s=>s.open).length+' von '+shops.length+'</strong>'+row('Im Team',staff.length)+row('Neue Bewerbungen',apps.length))+'</div>'
@@ -112,14 +112,14 @@ const profiles=[
  ['Fünf Jahre · Volksfeste','Kassenübergaben koordiniert, Pausen geplant und Tagesberichte geführt.','In der letzten Saison habe ich die Kassenübergaben für mehrere Stände organisiert. Wenn beim Zählen etwas fehlte, bin ich mit der Schicht noch einmal die Stornos durchgegangen, bevor wir den Abschluss abgegeben haben.']
 ]
 function prepareApplication(i){
- const c=candidates[i], [name,shop,pay]=c, ring=shop==='Ringewerfen'
+ const c=candidates[i], [name,shop,pay]=c, ring=shop==='Ringe der Karibik'
  const [station,tasks,story,hours,closing]=profiles[i<3?i:3+(i-3)%5]
  const availability=hours||['Do–So ab 15 Uhr','Mo–Fr ab 17 Uhr, Sa ganztägig','Fr–So ab 12 Uhr','Di–Sa ab 16 Uhr','Sa und So ab 11 Uhr','Mi–So ab 14 Uhr','Do–Sa ab 18 Uhr'][i%7]
  const role=ring?'am Spielstand':'an der Ticketkasse'
  const reason=(ring?[
- 'Beim Ringewerfen gefällt mir vor allem der Kontakt zu den Familien. Ich würde den Gästen vor dem ersten Wurf zeigen, welcher Ring für welchen Gewinn zählt.',
+ 'Bei „Ringe der Karibik“ gefällt mir vor allem der Kontakt zu den Familien. Ich würde den Gästen vor dem ersten Wurf zeigen, welcher Ring für welchen Gewinn zählt.',
  'Ich würde gern die Gewinnausgabe übernehmen. Zwischen den Runden kann ich die Ringe einsammeln und die Auslage auffüllen.',
- 'Beim Ringewerfen möchte ich den Kindern zeigen, wo sie stehen dürfen und wie sie den Ring am besten halten.']:
+ 'Bei „Ringe der Karibik“ möchte ich den Kindern zeigen, wo sie stehen dürfen und wie sie den Ring am besten halten.']:
  ['Am Mega Dance würde ich gern die Ticketkasse übernehmen. Den Umgang mit euren Fahrchips würde ich mir vor der ersten Schicht zeigen lassen.',
  'Für eure Kasse am Mega Dance bringe ich Geduld mit. Gerade bei großen Gruppen erkläre ich den Gesamtpreis, bevor ich das Geld annehme.',
  'Am Mega Dance würde ich gern an der Kasse arbeiten. Bei Schichtwechseln kann ich auch das Wechselgeld für die Ablösung vorbereiten.'])[i%3]
@@ -355,7 +355,7 @@ function run(a){
  else confirmAction={text:name+(hire?' für '+pay+' €/h einstellen?':' absagen?'),fn:()=>{if(hire)staff.push(selected);deliver(name,hire?'Zusage für '+job:'Absage für '+job,hire?'Willkommen im Team! Dein Stundenlohn beträgt '+pay+' €.':'Danke für deine Bewerbung. Leider können wir dir die Stelle nicht anbieten.','',true);apps=apps.filter(j=>j!==selected&&(!hire||candidates[j][1]!==job));selected=-1;tab=hire?1:0;return hire?name+' ist jetzt im Team.':'Absage verschickt.'}}
  }
  if(a.startsWith('toggle'))shop.open=!shop.open
- if(/^(minus|plus)/.test(a)){if(shop.name==='Ringewerfen'){shop.price=Math.min(600,Math.max(150,shop.price+(a.startsWith('plus')?50:-50)));msg='Mod-Preis · '+eur(shop.price)}}
+ if(/^(minus|plus)/.test(a)){if(shop.name==='Ringe der Karibik'){shop.price=Math.min(600,Math.max(150,shop.price+(a.startsWith('plus')?50:-50)));msg='Mod-Preis · '+eur(shop.price)}}
  if(a.startsWith('fix')&&shop.hp<100){let c=(100-shop.hp)*250;if(cash<c)msg='Guthaben reicht nicht.';else confirmAction={text:shop.name+' für '+eur(c)+' warten?',fn:()=>{book('Wartung · '+shop.name,c);costs+=c;shop.hp=100;return 'Wartung abgeschlossen.'}}}
 
  if(a==='latest')sourceMail=null

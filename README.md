@@ -4,13 +4,15 @@
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.14.14**
+**Aktuell · Kirmes Launcher 1.14.15**
 
-Am Laptop findest du jetzt den **Dienstplan**. Setze dein Team, Reservekräfte oder Aushilfen ein und vergleiche Umsatz und Kosten vor der Zusage. Bei passiven Geschäften änderst du den Mod-Preis über **Laptop → Betriebe → − / +**. Jeder Klick ändert ihn um 0,50 €. Für alle Funktionen bitte Kirmesbetrieb, Schausteller-Handy und Personalverwaltung zusammen aktualisieren.
+Bei Valhalla brauchst du das passende DLC und Ruf 80. Bei Sound Express und Pinball gilt jeweils Ruf 25 und das zugehörige DLC. Der Kassenhinweis zeigt, was noch fehlt. [Kassenhinweise ausprobieren](https://misu1998.github.io/kirmes-launcher/kasse.html)
+
+Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen. Bei passiven Geschäften änderst du den Preis unter **Betriebe → Mod-Preis** in 50-Cent-Schritten.
 
 [Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.14.14** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.14)
+**Änderungen in 1.14.15** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.15)
 
 Im Katalog stehen 24 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
@@ -89,7 +91,7 @@ Die zusätzliche Musik-Mod und die Musiksteuerung im F5-Handy entfallen. Nutze d
 
 ## Karriere
 
-Neue Karrieren starten mit 100 €. Kassiere Tickets, baue Ruf auf und kaufe eigene Betriebe. Spielstände wie Ringewerfen bringen passive Einnahmen. In der Personalverwaltung unter Pos1 kannst du Bewerbungen lesen und Mitarbeiter einstellen. Der Geschäftstag endet nach 60 aktiven Minuten in Kompakt oder 120 in Realistisch. Im Büro kannst du den Tagesabschluss auch früher auslösen.
+Neue Karrieren starten mit 100 €. Kassiere Tickets, baue Ruf auf und kaufe eigene Betriebe. Spielbuden wie „Ringe der Karibik“ bringen passive Einnahmen. In der Personalverwaltung unter Pos1 kannst du Bewerbungen lesen und Mitarbeiter einstellen. Der Geschäftstag endet nach 60 aktiven Minuten in Kompakt oder 120 in Realistisch. Im Büro kannst du den Tagesabschluss auch früher auslösen.
 
 Über „Deinstallieren“ kannst du einzelne oder alle eigenen Mods und auf Wunsch den Launcher entfernen. Deine Karriere und Sicherungen bleiben erhalten.
 
