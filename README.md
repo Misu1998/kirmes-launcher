@@ -4,7 +4,9 @@
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.14.24**
+**Aktuell · Kirmes Launcher 1.14.25**
+
+**Kirmesbetrieb 1.15.59** · Wähle am Laptop unter „Betriebe“ dein gekauftes oder geleastes Fahrgeschäft. Verbinde den Standort und setze Personal oder eine Aushilfe ein. Bei geöffneter Kirmes übernimmt die KI die Besucherkasse, während du das Fahrpult bedienst. Nach dem Abmelden wartet die Mod auf das Ende der Fahrt und fordert die Fahr-KI an. Zum Selbstkassieren wählst du am Klemmbrett „Kasse“, wenn die Rolle frei und freigeschaltet ist. Sobald du den Kassenplatz übernommen hast und die KI dort aus ist, erfasst die Mod deine Verkäufe. Mit „Selbst führen“ schaltest du die Personalautomatik für deinen Betrieb aus. Die Mod nutzt die vorhandenen Spielfunktionen und lässt die Originaldateien unverändert.
 
 **Schausteller-Handy & Laptop 2.3.50** · Mit F5 öffnest du das Handy. Im Ring vor der Wohnwagentür öffnest du mit Pos1 den Laptop.
 
@@ -30,7 +32,7 @@ Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen.
 
 [Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.14.24** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.24)
+**Änderungen in 1.14.25** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.25)
 
 Im Katalog stehen 25 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
