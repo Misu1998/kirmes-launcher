@@ -4,7 +4,11 @@
 
 **[Launcher herunterladen](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.14.15**
+**Aktuell · Kirmes Launcher 1.14.16**
+
+Offene Kredit- und Leasingraten werden automatisch eingezogen. Standgebühren für Touren sind ab Anreise fällig. Was du schon bezahlt hast, wird übersprungen.
+
+Bei aktivem Finanzamt werden alle sieben Spieltage 10 % des positiven Betriebsgewinns fällig. Zahlst du vorab, beginnen die sieben Tage von vorn.
 
 Bei Valhalla brauchst du das passende DLC und Ruf 80. Bei Sound Express und Pinball gilt jeweils Ruf 25 und das zugehörige DLC. Der Kassenhinweis zeigt, was noch fehlt. [Kassenhinweise ausprobieren](https://misu1998.github.io/kirmes-launcher/kasse.html)
 
@@ -12,7 +16,7 @@ Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen.
 
 [Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.14.15** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.15)
+**Änderungen in 1.14.16** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.16)
 
 Im Katalog stehen 24 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
@@ -72,7 +76,7 @@ Rechner, Kalender, Erfolge und Einstellungen haben eigene App-Symbole. Ein roter
 ## Version 1.10.0
 
 - [Fairground Online im Steam-Shop öffnen](https://store.steampowered.com/app/3310530/).
-- Die Bank vergibt Kredite ab 0 € Guthaben. Eigene Betriebe und pünktliche Zahlungen erhöhen das Limit auf bis zu 100.000 €. Bezahle manuell oder per Dauerauftrag. Nach drei versäumten Raten drohen Pfändung und Insolvenz.
+- Die Bank vergibt Kredite ab 0 € Guthaben. Eigene Betriebe und pünktliche Zahlungen erhöhen das Limit auf bis zu 100.000 €. Zahle vorab oder lass offene Raten am Tagesende abbuchen. Nach drei versäumten Raten drohen Pfändung und Insolvenz.
 - Kassiere auch an fremden Geschäften. Für das Fahrpult brauchst du den passenden eigenen oder geleasten Betrieb. Mit Technik Plus steht nach zehn Fahrstunden die TÜV-Prüfung an.
 - Plane Schichten und Urlaub, prüfe Betriebsstunden und Verschleiß. Das F5-Handy zeigt dein Ergebnis, anstehende Raten und Störungen.
 - Besucher haben simulierte Budgets. Erst ein weiterer erkannter Kauf am selben Geschäft zählt als Wiederkehr. Die Mod bucht kein Geld vom Karrierekonto ab.
