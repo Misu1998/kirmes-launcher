@@ -4,7 +4,9 @@
 
 **[Windows-Setup](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe)** · **[ZIP-Alternative](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.14.29**
+**Aktuell · Kirmes Launcher 1.14.30**
+
+**F9 · Mods im Spiel umschalten** · Mit F9 kannst du im Einzelspieler geladene Mods einzeln pausieren und sofort wieder einschalten. Deine Auswahl bleibt gespeichert. Oben wechselst du zwischen Kompakt und Realistisch. Mit „Hunger & Durst“ kannst du den WC-Bedarf in beiden Modi ein- und ausschalten. Die Partie läuft bei geöffnetem Menü weiter. Wähle eine Zeile per Mausklick oder mit den Pfeiltasten und Enter. Bei „Nicht geladen“ aktivierst du die Mod im Launcher vor dem nächsten Spielstart.
 
 **Kleiner Hotfix für die Startaufgaben** · Mit „Kirmesbetrieb“ findest du bei einer neuen oder zurückgesetzten Karriere zuerst den Wohnwagen und danach die Gästekasse von Mega Dance. Das klappt auch ohne „Hunger & Durst“ und mit freiem Zugang. Beim Laden einer bestehenden Karriere starten die Aufgaben nicht von vorn.
 
@@ -12,13 +14,13 @@
 
 **Schneller wieder fit** · Bei voller Sättigung und Flüssigkeit gewinnst du im Stehen 1 % Energie alle 5 Sekunden in „Kompakt“ und alle 10 Sekunden in „Realistisch“. Am Wohnwagen erholst du dich doppelt so schnell.
 
-**Freier Zugang** · Bei geschlossenem Spiel oben unter „Meine Mods“ oder im Modkatalog einschalten. Die Einstellung wird automatisch gespeichert und gilt beim nächsten Spielstart. Kassen und Pulte bleiben nach den Regeln des Grundspiels zugänglich. Die Mod verlangt dafür weder Ruf noch Eigentum oder Leasing. Kameras bleiben aktiv. Fremde KI-Verkäufe bringen deiner Firma kein Geld.
+**Freier Zugang** · Mit Kirmesbetrieb kannst du den freien Zugang direkt über F9 umschalten. Bei geschlossenem Spiel findest du den Schalter im Launcher unter „Meine Mods“ oder im Modkatalog. Kassen und Pulte bleiben nach den Regeln des Grundspiels zugänglich. Die Mod verlangt dafür weder Ruf noch Eigentum oder Leasing. Kameras bleiben aktiv. Fremde KI-Verkäufe bringen deiner Firma kein Geld.
 
-**Kirmesbetrieb 1.15.64** · Wähle am Laptop unter „Betriebe“ dein gekauftes oder geleastes Fahrgeschäft. Verbinde den Standort und setze Personal oder eine Aushilfe ein. Bei geöffneter Kirmes übernimmt die KI die Besucherkasse, während du das Fahrpult bedienst. Nach dem Abmelden wartet die Mod auf das Ende der Fahrt und fordert die Fahr-KI an. Zum Selbstkassieren wählst du am Klemmbrett „Kasse“, wenn die Rolle frei und freigeschaltet ist. Sobald du den Kassenplatz übernommen hast und die KI dort aus ist, erfasst die Mod deine Verkäufe. Mit „Selbst führen“ schaltest du die Personalautomatik für deinen Betrieb aus. Die Mod nutzt die vorhandenen Spielfunktionen und lässt die Originaldateien unverändert.
+**Kirmesbetrieb 1.15.66** · Wähle am Laptop unter „Betriebe“ dein gekauftes oder geleastes Fahrgeschäft. Verbinde den Standort und setze Personal oder eine Aushilfe ein. Bei geöffneter Kirmes übernimmt die KI die Besucherkasse, während du das Fahrpult bedienst. Nach dem Abmelden wartet die Mod auf das Ende der Fahrt und fordert die Fahr-KI an. Zum Selbstkassieren wählst du am Klemmbrett „Kasse“, wenn die Rolle frei und freigeschaltet ist. Sobald du den Kassenplatz übernommen hast und die KI dort aus ist, erfasst die Mod deine Verkäufe. Mit „Selbst führen“ schaltest du die Personalautomatik für deinen Betrieb aus. Die Mod nutzt die vorhandenen Spielfunktionen und lässt die Originaldateien unverändert.
 
-**Schausteller-Handy & Laptop 2.3.54** · Das Büro und der Wohnwagenring funktionieren auch ohne Kirmesbetrieb. Mit F5 öffnest du das Handy. Im Ring vor der Wohnwagentür öffnest du mit Pos1 den Laptop.
+**Schausteller-Handy & Laptop 2.3.56** · Das Büro und der Wohnwagenring funktionieren auch ohne Kirmesbetrieb. Mit F5 öffnest du das Handy. Im Ring vor der Wohnwagentür öffnest du mit Pos1 den Laptop.
 
-**Kirmeswache 1.0.15** · Alle Kameras behalten ihren Standort und Blickwinkel. Bei SkySpin und Starlight siehst du die Fahrt von der Seite. Mega Dance, Pinball und Rotator haben neue Bildausschnitte.
+**Kirmeswache 1.0.17** · Alle Kameras behalten ihren Standort und Blickwinkel. Bei SkySpin und Starlight siehst du die Fahrt von der Seite. Mega Dance, Pinball und Rotator haben neue Bildausschnitte.
 
 Mit Kirmeswache siehst du sechs Livebilder am Fahrpult. Klicke ein Bild zum Vergrößern an. Die zwölf Platzkameras findest du am Laptop unter „Sicherheit“. Aktiviere dafür Kirmeswache und „Schausteller-Handy & Laptop“.
 
@@ -40,7 +42,7 @@ Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen.
 
 [Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.14.29** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.29)
+**Änderungen in 1.14.30** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.30)
 
 Im Katalog stehen 25 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
