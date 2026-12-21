@@ -1,0 +1,105 @@
+name: Discord – Kirmes Launcher
+"on":
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      announce_11432:
+        description: "Startbeitrag zu 1.14.32 einmalig senden"
+        type: boolean
+        required: true
+        default: false
+permissions: {}
+jobs:
+  discord:
+    if: >-
+      github.repository == 'Misu1998/kirmes-launcher' &&
+      github.run_attempt == 1 &&
+      ((github.event_name == 'release' && !github.event.release.prerelease && !github.event.release.draft) ||
+       (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.announce_11432))
+    permissions:
+      actions: read
+    concurrency:
+      group: discord-${{ github.event.release.tag_name || 'v1.14.32' }}
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Doppelten Startbeitrag vermeiden
+        if: github.event_name == 'workflow_dispatch'
+        id: start
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          count=$(gh api 'repos/Misu1998/kirmes-launcher/actions/workflows/discord-release.yml/runs?event=workflow_dispatch&status=success&per_page=1' --jq '.total_count')
+          [[ "$count" =~ ^[0-9]+$ ]]
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+      - name: Versionshinweise in Discord posten
+        if: github.event_name == 'release' || steps.start.outputs.count == '0'
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        shell: bash
+        run: |
+          node <<'NODE'
+          const repo = 'https://github.com/Misu1998/kirmes-launcher';
+          const site = 'https://misu1998.github.io/kirmes-launcher/';
+          function card(release) {
+            const {tag_name: tag, body = '', name = ''} = release;
+            if (release.draft || release.prerelease || !/^v\d+\.\d+\.\d+$/.test(tag)) return null;
+            const url = repo + '/releases/tag/' + tag;
+            const blocks = (body || '').replace(/\r/g, '').trim().split(/\n\s*\n/);
+            const clean = s => s.replace(/https?:\/\/\S+/gi,'').replace(/^[#\s]+/, '').replace(/[*_`~\[\]<>|]/g, '').replace(/@/g, '＠').replace(/\s+/g, ' ').trim();
+            const headed = /^#/.test(blocks[0]);
+            let title = clean((headed ? blocks[0] : name) || '').slice(0, 100) || 'Eine neue Version ist da';
+            const hotfix = /hotfix/i.test(title + ' ' + name);
+            const summary = clean(blocks[headed ? 1 : 0] || '');
+            let intro = summary.length > 300 ? summary.slice(0, 295).replace(/\s+\S*$/, '') + ' …' : summary || 'Die vollständigen Änderungen findet ihr auf GitHub.';
+            if (tag === 'v1.14.32') {
+              title = 'F9 öffnet euer Mod-Menü';
+              intro = 'Im Einzelspieler könnt ihr geladene Mods **einzeln oder gemeinsam** pausieren und wieder einschalten. Eure Auswahl bleibt gespeichert.\n\n**F9** ersetzt Strg + F6 und öffnet das Menü auch dann, wenn alle Mods pausiert sind.';
+            } else if (tag === 'v1.14.31') {
+              title = 'Navi-Absturz behoben';
+              intro = 'Wer den Navi-Pfeilen durch eine Menschenmenge folgte, konnte einen Spielabsturz erleben. Der Hotfix behebt den Fehler in der Wegprüfung.\n\n**Betroffene Mods**\nKirmesbetrieb, Hunger & Durst und Gastronomie';
+            }
+            const text = content=>({type:10,content});
+            const image = site+'discord/'+(hotfix?'hotfix':'update')+'.png';
+            return {username:'Kirmes Launcher',avatar_url:site+'discord/riesenrad.png',flags:32768,allowed_mentions:{parse:[]},
+              components:[{type:17,accent_color:hotfix?0xffbe55:0x32e6ce,components:[
+                {type:12,items:[{media:{url:image},description:'Kirmes Launcher mit beleuchtetem Riesenrad und Feuerwerk'}]},
+                text('-# **'+(hotfix?'🟠  HOTFIX':'🟢  UPDATE')+'  '+tag.slice(1)+'**   •   Fairground Online\n## '+title+'\n'+intro),
+                {type:14,divider:true,spacing:1},
+                text('**So aktualisiert ihr**\nKarriere sichern, Spiel schließen und im **Update-Center** den Launcher und eure Mods aktualisieren.'),
+                text('**[⬇  Download & Mods]('+site+')**  ·  [Änderungen]('+url+')  ·  [GitHub ↗]('+repo+')')
+              ]}]};
+          }
+
+          async function send(event, endpoint, request) {
+            const release = event.release;
+            if (!release || event.action !== 'published' || event.repository?.full_name !== 'Misu1998/kirmes-launcher') return;
+            const payload = card(release);
+            if (!payload) return;
+            if (!/^https:\/\/discord\.com\/api\/webhooks\/\d+\/[A-Za-z0-9._-]+$/.test(endpoint || '')) {
+              throw new Error('DISCORD_WEBHOOK fehlt oder hat ein falsches Format.');
+            }
+            const response = await request(endpoint + '?wait=true&with_components=true', {
+              method:'POST', redirect:'error', signal:AbortSignal.timeout(15000),
+              headers:{'Content-Type':'application/json'},
+              body:JSON.stringify(payload)
+            }).catch(() => { throw new Error('Keine Antwort von Discord. Vor erneutem Versand den Kanal prüfen.'); });
+            if (!response.ok) throw new Error('Discord antwortete mit HTTP ' + response.status);
+            const message = await response.json();
+            if (!message?.id || message.components?.[0]?.type !== 17) throw new Error('Karte nicht bestätigt. Bitte Kanal prüfen.');
+            console.log('Discord hat die Nachricht für ' + release.tag_name + ' bestätigt.');
+          }
+
+          const event = JSON.parse(require('node:fs').readFileSync(process.env.GITHUB_EVENT_PATH,'utf8'));
+          if (process.env.GITHUB_EVENT_NAME === 'workflow_dispatch') {
+            event.release = {tag_name:'v1.14.32'};
+            event.action = 'published';
+          }
+          send(event, process.env.DISCORD_WEBHOOK, fetch).catch(error => {
+            console.error(error.message);
+            process.exitCode = 1;
+          });
+          NODE
