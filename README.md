@@ -4,11 +4,13 @@
 
 **[Windows-Setup](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe)** · **[ZIP-Alternative](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.14.26**
+**Aktuell · Kirmes Launcher 1.14.27**
 
-**Freier Zugang** · Unter Einstellungen → Spielmodus aktivieren, Einstellungen speichern und das Spiel neu starten. Kassen und Pulte bleiben nach den Regeln des Grundspiels zugänglich. Die Mod verlangt dafür weder Ruf noch Eigentum oder Leasing. Kameras bleiben aktiv. Fremde KI-Verkäufe bringen deiner Firma kein Geld.
+**Schneller wieder fit** · Bei voller Sättigung und Flüssigkeit gewinnst du im Stehen 1 % Energie alle 5 Sekunden in „Kompakt“ und alle 10 Sekunden in „Realistisch“. Am Wohnwagen erholst du dich doppelt so schnell.
 
-**Kirmesbetrieb 1.15.61** · Wähle am Laptop unter „Betriebe“ dein gekauftes oder geleastes Fahrgeschäft. Verbinde den Standort und setze Personal oder eine Aushilfe ein. Bei geöffneter Kirmes übernimmt die KI die Besucherkasse, während du das Fahrpult bedienst. Nach dem Abmelden wartet die Mod auf das Ende der Fahrt und fordert die Fahr-KI an. Zum Selbstkassieren wählst du am Klemmbrett „Kasse“, wenn die Rolle frei und freigeschaltet ist. Sobald du den Kassenplatz übernommen hast und die KI dort aus ist, erfasst die Mod deine Verkäufe. Mit „Selbst führen“ schaltest du die Personalautomatik für deinen Betrieb aus. Die Mod nutzt die vorhandenen Spielfunktionen und lässt die Originaldateien unverändert.
+**Freier Zugang** · Bei geschlossenem Spiel oben unter „Meine Mods“ oder im Modkatalog einschalten. Die Einstellung wird automatisch gespeichert und gilt beim nächsten Spielstart. Kassen und Pulte bleiben nach den Regeln des Grundspiels zugänglich. Die Mod verlangt dafür weder Ruf noch Eigentum oder Leasing. Kameras bleiben aktiv. Fremde KI-Verkäufe bringen deiner Firma kein Geld.
+
+**Kirmesbetrieb 1.15.62** · Wähle am Laptop unter „Betriebe“ dein gekauftes oder geleastes Fahrgeschäft. Verbinde den Standort und setze Personal oder eine Aushilfe ein. Bei geöffneter Kirmes übernimmt die KI die Besucherkasse, während du das Fahrpult bedienst. Nach dem Abmelden wartet die Mod auf das Ende der Fahrt und fordert die Fahr-KI an. Zum Selbstkassieren wählst du am Klemmbrett „Kasse“, wenn die Rolle frei und freigeschaltet ist. Sobald du den Kassenplatz übernommen hast und die KI dort aus ist, erfasst die Mod deine Verkäufe. Mit „Selbst führen“ schaltest du die Personalautomatik für deinen Betrieb aus. Die Mod nutzt die vorhandenen Spielfunktionen und lässt die Originaldateien unverändert.
 
 **Schausteller-Handy & Laptop 2.3.52** · Das Büro und der Wohnwagenring funktionieren auch ohne Kirmesbetrieb. Mit F5 öffnest du das Handy. Im Ring vor der Wohnwagentür öffnest du mit Pos1 den Laptop.
 
@@ -34,7 +36,7 @@ Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen.
 
 [Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.14.26** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.26)
+**Änderungen in 1.14.27** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.27)
 
 Im Katalog stehen 25 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
