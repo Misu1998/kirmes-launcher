@@ -4,7 +4,9 @@
 
 **[Windows-Setup](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe)** · **[ZIP-Alternative](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.14.32**
+**Aktuell · Kirmes Launcher 1.14.33**
+
+**Kleiner Hotfix für Teufelstanz** · Beim Teufelstanz konnten vorbeifahrende Gondeln das Bild auf dem Kameramonitor verschmieren. Kirmeswache 1.0.19 schirmt die Anzeige jetzt mit einer festen Rückwand bis über den Rand ab.
 
 **F9 · Mods einzeln oder gemeinsam schalten** · Drücke im Einzelspieler F9 und klicke eine geladene Mod an, um sie aus- oder wieder einzuschalten. Mit „Alle pausieren“ oder „Alle aktivieren“ änderst du die gesamte Auswahl. Die Partie läuft weiter.
 
@@ -24,7 +26,7 @@
 
 **Schausteller-Handy & Laptop 2.3.57** · Das Büro und der Wohnwagenring funktionieren auch ohne Kirmesbetrieb. Mit F5 öffnest du das Handy. Im Ring vor der Wohnwagentür öffnest du mit Pos1 den Laptop.
 
-**Kirmeswache 1.0.18** · Alle Kameras behalten ihren Standort und Blickwinkel. Bei SkySpin und Starlight siehst du die Fahrt von der Seite. Mega Dance, Pinball und Rotator haben neue Bildausschnitte.
+**Kirmeswache 1.0.19** · Alle Kameras behalten ihren Standort und Blickwinkel. Bei SkySpin und Starlight siehst du die Fahrt von der Seite. Mega Dance, Pinball und Rotator haben neue Bildausschnitte.
 
 Mit Kirmeswache siehst du sechs Livebilder am Fahrpult. Klicke ein Bild zum Vergrößern an. Die zwölf Platzkameras findest du am Laptop unter „Sicherheit“. Aktiviere dafür Kirmeswache und „Schausteller-Handy & Laptop“.
 
@@ -46,7 +48,7 @@ Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen.
 
 [Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.14.32** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.32)
+**Änderungen in 1.14.33** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.33)
 
 Im Katalog stehen 25 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
