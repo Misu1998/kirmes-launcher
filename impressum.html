@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Impressum · Kirmes Launcher</title>
+  <title>Impressum · PixelTreff – Kirmes Launcher</title>
   <style>
     * { box-sizing:border-box }
     body { margin:0; min-height:100vh; color:#ebf9ff; background:radial-gradient(ellipse at 82% 18%,#103446,transparent 48%),#07121f; font:17px/1.6 "Segoe UI",sans-serif }
@@ -17,7 +17,10 @@
     a:focus-visible { outline:2px solid #ffd480; outline-offset:5px }
     h1 { font-size:clamp(38px,7vw,62px); line-height:1.1; letter-spacing:-.04em; margin:clamp(32px,6vw,66px) 0 24px }
     section { padding:clamp(18px,4vw,36px); border:1px solid #335466; border-radius:20px; background:#0d2030 }
-    h2 { font-size:20px; margin:0 0 8px }
+    h2 { font-size:clamp(22px,4vw,30px); line-height:1.25; color:#65f4d4; margin:0 }
+    h3 { font-size:20px; margin:0 0 8px }
+    section p { margin:6px 0 22px; padding-bottom:22px; border-bottom:1px solid #335466 }
+    footer { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px 24px; margin-top:22px; color:#b4cad8 }
     address { font-style:normal; overflow-wrap:anywhere; margin-bottom:22px; padding-bottom:22px; border-bottom:1px solid #335466 }
     p { color:#b4cad8; font-size:15px }
   </style>
@@ -29,19 +32,23 @@
       <a href="index.html">← Zur Startseite</a>
     </header>
     <h1>Impressum</h1>
-    <section aria-labelledby="anbieter">
-      <h2 id="anbieter">Anbieter dieser Website</h2>
+    <section aria-labelledby="projekt">
+      <h2 id="projekt">PixelTreff – Kirmes Launcher</h2>
+      <p>Privates und kostenloses Fanprojekt für Fairground Online.</p>
+      <h3 id="anbieter">Verantwortlicher Anbieter</h3>
       <address>
         Robin Arnold<br>
         Hergeser Allee 14<br>
         98587 Steinbach-Hallenberg<br>
-        Thüringen, Deutschland
+        Deutschland
       </address>
-      <h2>Kontakt</h2>
+      <h3>Kontakt</h3>
       <a href="mailto:RArnold98@proton.me">RArnold98@proton.me</a>
     </section>
-    <p>Der Kirmes Launcher ist ein inoffizielles Fanprojekt für Fairground Online.</p>
-    <a href="datenschutz.html">Datenschutzerklärung</a>
+    <footer>
+      <small>© 2026 PixelTreff</small>
+      <a href="datenschutz.html">Datenschutzerklärung</a>
+    </footer>
   </main>
 </body>
 </html>

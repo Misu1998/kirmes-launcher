@@ -4,7 +4,9 @@
 
 **[Windows-Setup](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe)** · **[ZIP-Alternative](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.14.34**
+**Aktuell · Kirmes Launcher 1.14.35**
+
+**Kleine Änderung · PixelTreff auf Discord** · Über den Discord-Button im Launcher und auf der Website kommt ihr direkt zu PixelTreff. Wir haben auch das Impressum und die Copyright-Hinweise aktualisiert. Alle 25 Mods bleiben unverändert.
 
 **Sicherheits-Hotfix für Updates** · Der neue Launcher prüft direkt vor dem Austausch, ob die kopierten Mod-Dateien und der Launcher zum signierten Update passen. Bei einer Abweichung bricht er den Austausch ab. Alle 25 eigenen Mods tragen jetzt einen Herkunftshinweis mit Projektlink. Die Spielfunktionen bleiben gleich.
 
@@ -50,7 +52,7 @@ Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen.
 
 [Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.14.34** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.34)
+**Änderungen in 1.14.35** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.35)
 
 Im Katalog stehen 25 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
@@ -148,4 +150,4 @@ Mod-Profile, Mod-Check, einzelne Updates und automatische Karrieresicherungen vo
 
 ### Projekt und Weitergabe
 
-© 2026 Misu1998 · Kirmes Launcher und eigene Mod-Beiträge. Den offiziellen Download findet ihr unter https://misu1998.github.io/kirmes-launcher/. Bitte verlinkt diese Seite und fragt vor einer eigenen Veröffentlichung des Pakets oder einer bearbeiteten Fassung an. Gesetzliche Nutzungsbefugnisse und Rechte Dritter bleiben unberührt. Für Drittkomponenten gelten die jeweiligen Bedingungen.
+© 2026 PixelTreff · Kirmes Launcher und eigene Mod-Beiträge. Den offiziellen Download findet ihr unter https://misu1998.github.io/kirmes-launcher/. Bitte verlinkt diese Seite und fragt vor einer eigenen Veröffentlichung des Pakets oder einer bearbeiteten Fassung an. Gesetzliche Nutzungsbefugnisse und Rechte Dritter bleiben unberührt. Für Drittkomponenten gelten die jeweiligen Bedingungen.
