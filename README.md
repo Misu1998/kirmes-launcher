@@ -4,9 +4,9 @@
 
 **[Windows-Setup](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe)** · **[ZIP-Alternative](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.14.35**
+**Aktuell · Kirmes Launcher 1.15.0**
 
-**Kleine Änderung · PixelTreff auf Discord** · Über den Discord-Button im Launcher und auf der Website kommt ihr direkt zu PixelTreff. Wir haben auch das Impressum und die Copyright-Hinweise aktualisiert. Alle 25 Mods bleiben unverändert.
+**Sicherheits-Hotfix · Zugang über PixelTreff** · Für Setup, ZIP und bisherige Tester sind Internet, Discord und eine einmalige Teamfreigabe pro Installation erforderlich. Nach der Anmeldung geht die Anfrage automatisch ans Team. Normale Neustarts und Updates behalten die Freigabe. Die aktualisierten PixelTreff-Mods werden nur beim Spielstart über den freigegebenen Launcher aktiv. [Datenschutz zur Anmeldung](https://misu1998.github.io/kirmes-launcher/datenschutz.html#discord)
 
 **Sicherheits-Hotfix für Updates** · Der neue Launcher prüft direkt vor dem Austausch, ob die kopierten Mod-Dateien und der Launcher zum signierten Update passen. Bei einer Abweichung bricht er den Austausch ab. Alle 25 eigenen Mods tragen jetzt einen Herkunftshinweis mit Projektlink. Die Spielfunktionen bleiben gleich.
 
@@ -52,7 +52,7 @@ Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen.
 
 [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.14.35** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.35)
+**Änderungen in 1.15.0** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.15.0)
 
 Im Katalog stehen 25 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
