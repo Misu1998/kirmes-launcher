@@ -4,7 +4,9 @@
 
 **[Windows-Setup](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe)** · **[ZIP-Alternative](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.15.0**
+**Aktuell · Kirmes Launcher 1.15.1**
+
+**Mini-Hotfix** · Raten während der Kassenschicht bezahlen, frühere Schichten im Teamchat anfragen und Bewerbungen mit dem Mausrad durchlesen. Die Kassenanzeige blendet doppelten Preistext bei den Pfeilen aus.
 
 **Sicherheits-Hotfix · Zugang über PixelTreff** · Für Setup, ZIP und bisherige Tester sind Internet, Discord und eine einmalige Teamfreigabe pro Installation erforderlich. Nach der Anmeldung geht die Anfrage automatisch ans Team. Normale Neustarts und Updates behalten die Freigabe. Die aktualisierten PixelTreff-Mods werden nur beim Spielstart über den freigegebenen Launcher aktiv. [Datenschutz zur Anmeldung](https://misu1998.github.io/kirmes-launcher/datenschutz.html#discord)
 
@@ -52,7 +54,7 @@ Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen.
 
 [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
-**Änderungen in 1.15.0** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.15.0)
+**Änderungen in 1.15.1** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.15.1)
 
 Im Katalog stehen 25 Mods. Die ZIP enthält für die Updateprüfung alter Launcher zusätzlich die bisherige Rabatt.dll. Sie gehört nicht zur aktuellen Auswahl. Bitte die Mods über den Launcher installieren.
 
