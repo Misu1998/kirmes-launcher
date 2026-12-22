@@ -50,7 +50,7 @@ Bei Valhalla brauchst du das passende DLC und Ruf 80. Bei Sound Express und Pinb
 
 Im Dienstplan am Laptop kannst du Personal einteilen und die Kosten vergleichen. Bei passiven Geschäften änderst du den Preis unter **Betriebe → Mod-Preis** in 50-Cent-Schritten.
 
-[Handy und Laptop im Browser ausprobieren](https://misu1998.github.io/kirmes-launcher/#buero) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
+[Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html)
 
 **Änderungen in 1.14.35** · [Vollständige Versionshinweise](https://github.com/Misu1998/kirmes-launcher/releases/tag/v1.14.35)
 
@@ -106,8 +106,6 @@ Rechner, Kalender, Erfolge und Einstellungen haben eigene App-Symbole. Ein roter
 - F5 → Wirtschaft → Leasing. Nach 2 % Anzahlung zahlst du 60 Monatsraten zu je 1,2 % im Abstand von 30 Spieltagen. Danach kannst du für 36 % übernehmen, zurückgeben oder um zwölf Raten verlängern. Bei drei aufeinanderfolgenden Ausfällen wird das Geschäft zurückgenommen.
 - Im Büro findest du unter Firma die Konten, Bewerbungen, Prämien, den Festkalender und Gebote für Standplätze. Alle 30 Tage fallen pro Betrieb 25 € Verwaltungskosten an.
 - Der Start über den Launcher sichert eine bestehende Karriere automatisch. Unter Sicherungen gibt es fünf Spielstände. Die Mod-Ampel prüft Dateien und Spieltypen. Die Spielzeit erfasst Zeit mit aktivierter Mod bei geöffnetem Launcher.
-
-[Handy mit Beispielkarriere ausprobieren](https://misu1998.github.io/kirmes-launcher/#handy)
 
 ## Version 1.10.0
 
