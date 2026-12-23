@@ -10,9 +10,9 @@ Die Mod-Übersicht, Beschreibungen und Bedienhinweise findest du nach der Freiga
 
 ## Nutzungshinweise
 
-Der Kirmes Launcher und die PixelTreff-Mods sind ein unabhängiges Community-Projekt für den Einzelspieler. Sichere vor der Installation und vor Updates deine Spielstände und Mods. Bei Fragen hilft dir das Team auf [PixelTreff bei Discord](https://discord.gg/4pNVFHYAgg).
+Der Kirmes Launcher ist ein Fanprojekt von PixelTreff für den Einzelspieler. Schließe vor der Installation das Spiel und sichere deine Spielstände und Mods. Bei einem Fehler helfen uns auf [PixelTreff bei Discord](https://discord.gg/4pNVFHYAgg) die genaue Fehlermeldung und die Versionsnummern von Spiel und Launcher.
 
-[Alle Nutzungshinweise zu Installation, Support und Weitergabe](https://misu1998.github.io/kirmes-launcher/#nutzung)
+[Häufige Fragen zu Freigabe, Karrieresicherung und Weitergabe](https://misu1998.github.io/kirmes-launcher/#nutzung)
 
 ## Einrichtung
 
