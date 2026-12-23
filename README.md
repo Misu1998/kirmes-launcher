@@ -8,6 +8,12 @@
 
 Die Mod-Übersicht, Beschreibungen und Bedienhinweise findest du nach der Freigabe im Launcher.
 
+## Nutzungshinweise
+
+Der Kirmes Launcher und die PixelTreff-Mods sind ein unabhängiges Community-Projekt für den Einzelspieler. Sichere vor der Installation und vor Updates deine Spielstände und Mods. Bei Fragen hilft dir das Team auf [PixelTreff bei Discord](https://discord.gg/4pNVFHYAgg).
+
+[Alle Nutzungshinweise zu Installation, Support und Weitergabe](https://misu1998.github.io/kirmes-launcher/#nutzung)
+
 ## Einrichtung
 
 1. Installiere Fairground Online über Steam. Starte das Spiel einmal und schließe es wieder.

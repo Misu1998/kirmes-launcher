@@ -1,54 +1,66 @@
 <!doctype html>
-<html lang="de">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>Impressum · PixelTreff – Kirmes Launcher</title>
-  <style>
-    * { box-sizing:border-box }
-    body { margin:0; min-height:100vh; color:#ebf9ff; background:radial-gradient(ellipse at 82% 18%,#103446,transparent 48%),#07121f; font:17px/1.6 "Segoe UI",sans-serif }
-    main { width:min(88%,760px); margin:auto; padding-bottom:40px }
-    header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:24px 0; border-bottom:1px solid #ffffff25 }
-    header b { font-size:21px }
-    header a { font-size:15px; color:#c0d4df }
-    a,header span { color:#65f4d4; text-underline-offset:4px; overflow-wrap:anywhere }
-    a:hover { color:white }
-    a:focus-visible { outline:2px solid #ffd480; outline-offset:5px }
-    h1 { font-size:clamp(38px,7vw,62px); line-height:1.1; letter-spacing:-.04em; margin:clamp(32px,6vw,66px) 0 24px }
-    section { padding:clamp(18px,4vw,36px); border:1px solid #335466; border-radius:20px; background:#0d2030 }
-    h2 { font-size:clamp(22px,4vw,30px); line-height:1.25; color:#65f4d4; margin:0 }
-    h3 { font-size:20px; margin:0 0 8px }
-    section p { margin:6px 0 22px; padding-bottom:22px; border-bottom:1px solid #335466 }
-    footer { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px 24px; margin-top:22px; color:#b4cad8 }
-    address { font-style:normal; overflow-wrap:anywhere; margin-bottom:22px; padding-bottom:22px; border-bottom:1px solid #335466 }
-    p { color:#b4cad8; font-size:15px }
-  </style>
-</head>
-<body>
-  <main>
-    <header>
-      <b><span aria-hidden="true">✳</span> Kirmes Launcher</b>
-      <a href="index.html">← Zur Startseite</a>
-    </header>
-    <h1>Impressum</h1>
-    <section aria-labelledby="projekt">
-      <h2 id="projekt">PixelTreff – Kirmes Launcher</h2>
+<html lang="de"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>Impressum · PixelTreff – Kirmes Launcher</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090f19;padding:clamp(12px,4vw,44px);font:16px "Segoe UI",sans-serif}
+.pt-usage{scroll-margin-top:24px;margin:40px 0;padding:clamp(20px,4vw,40px);background:#141f2f;color:#f2f7ff;border:1px solid #263447;border-radius:20px;text-align:left}
+.pt-usage h2,.pt-usage h1{font:700 clamp(26px,3vw,34px)/1.2 "Segoe UI",sans-serif;letter-spacing:-.7px;color:#63efcf;margin:0 0 6px}
+.pt-usage .pt-part{display:grid;grid-template-columns:42px minmax(0,1fr);gap:18px;padding:22px 0}
+.pt-usage .pt-part+.pt-part{border-top:1px solid #2b3d51}.pt-usage .pt-part:last-child{padding-bottom:0}
+.pt-usage .pt-ico{display:grid;place-items:center;width:42px;height:42px;background:#15393e;border-radius:12px;color:#63efcf}
+.pt-usage h3{margin:0 0 7px;font:650 19px/1.35 "Segoe UI",sans-serif;color:#f2f7ff}
+.pt-usage p{margin:0;max-width:none;font:400 16px/1.6 "Segoe UI",sans-serif;color:#becde0}
+.pt-usage a{color:#63efcf;text-decoration:underline;text-underline-offset:3px}.pt-usage a:hover,.pt-usage a:focus-visible{color:#f2f7ff}
+@media(max-width:600px){.pt-usage .pt-part{grid-template-columns:32px minmax(0,1fr);gap:10px;padding:18px 0}.pt-usage .pt-ico{width:32px;height:32px;border-radius:9px}.pt-usage .pt-ico svg{width:20px}.pt-usage p{grid-column:1/-1;font-size:15px}.pt-usage .pt-part>div{display:contents}.pt-usage h3{align-self:center;margin:0;font-size:17px}}
+main.pt-usage{max-width:938px;margin:0 auto}main.pt-usage section{display:contents} .pt-brand{color:#63efcf;letter-spacing:1.9px;text-transform:uppercase;font-size:12px;font-weight:650;margin-bottom:12px}
+/* Navigation */
+body{min-height:100vh;background:radial-gradient(ellipse at 86% 0,#103446,transparent 720px),#090f19}
+main.pt-usage{overflow-wrap:anywhere;line-height:1.55}
+.pt-usage a:focus-visible{outline:2px solid #63efcf;outline-offset:4px}
+.pt-brand{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.pt-brand a{letter-spacing:0;text-transform:none;font-size:15px;font-weight:500}
+.pt-nav,.pt-usage nav{display:flex;gap:10px 24px;flex-wrap:wrap;font-size:15px}
+.pt-nav{margin-top:24px;padding-top:22px;border-top:1px solid #2b3d51}
+.pt-nav small{margin-right:auto;align-self:center;color:#a1b3ca;font-size:14px}
+.pt-usage .date{font-size:14px;color:#a1b3ca;margin-bottom:6px}
+.pt-usage .note{border-left:3px solid #63efcf;padding:12px 18px;background:#101925;border-radius:0 10px 10px 0;margin:20px 0}
+.pt-usage nav{padding-bottom:22px}
+.pt-usage section.pt-part{border-top:1px solid #2b3d51;scroll-margin-top:12px}
+.pt-usage h1+section.pt-part{border:0}
+.pt-part h2{margin:0 0 7px;font:650 20px/1.35 "Segoe UI",sans-serif;letter-spacing:normal;color:#f2f7ff}
+.pt-part:target h2,.pt-part h3:not(:first-child){color:#63efcf}
+.pt-part h3:not(:first-child){margin-top:22px;font-size:17px}
+.pt-part p+p,.pt-part ul{margin-top:12px}
+.pt-part address,.pt-part li{font-style:normal;color:#becde0}
+.pt-part ul{padding-left:20px}.pt-part li+li{margin-top:10px}
+.pt-part strong{color:#f2f7ff}
+@media(max-width:600px){
+ .pt-usage section.pt-part>div{display:block;grid-column:1/-1}
+ .pt-usage section.pt-part{display:block;position:relative}
+ section.pt-part .pt-ico{position:absolute;top:18px}
+ section.pt-part h2{display:flex;align-items:center;min-height:32px;margin-left:44px;font-size:18px;margin-bottom:12px}
+ .pt-nav small{width:100%}.pt-nav,.pt-usage nav{gap:12px 18px}
+}
+</style></head>
+<body><main id="oben" class="pt-usage">
+<header class="pt-brand">PixelTreff &nbsp; · &nbsp; Kirmes Launcher<a href="index.html">← Zur Startseite</a></header>
+<h1>Impressum</h1>
+<section class="pt-part" id="projekt"><span class="pt-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V4h10v17M15 10h5v11M8 8h1m2 0h1M8 12h1m2 0h1M9 21v-5h2v5"/></svg></span><div>
+      <h2>PixelTreff – Kirmes Launcher</h2>
       <p>Privates und kostenloses Fanprojekt für Fairground Online.</p>
-      <h3 id="anbieter">Verantwortlicher Anbieter</h3>
+      </div></section><section class="pt-part" id="anbieter"><span class="pt-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21a8 7 0 0 1 16 0"/></svg></span><div><h2>Verantwortlicher Anbieter</h2>
       <address>
         Robin Arnold<br>
         Hergeser Allee 14<br>
         98587 Steinbach-Hallenberg<br>
         Deutschland
       </address>
-      <h3>Kontakt</h3>
+      </div></section><section class="pt-part" id="nachrichten"><span class="pt-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg></span><div><h2>Kontakt</h2>
       <a href="mailto:RArnold98@proton.me">RArnold98@proton.me</a>
-    </section>
-    <footer>
-      <small>© 2026 PixelTreff</small>
-      <a href="datenschutz.html">Datenschutzerklärung</a>
-    </footer>
-  </main>
-</body>
-</html>
+    </div></section>
+<footer class="pt-nav"><small>© 2026 PixelTreff</small>
+<a href="index.html#nutzung">Nutzungshinweise</a>
+<a href="datenschutz.html">Datenschutz</a></footer>
+</main></body></html>

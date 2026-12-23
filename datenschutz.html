@@ -1,42 +1,52 @@
 <!doctype html>
-<html lang="de">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta name="robots" content="noindex">
-  <title>Datenschutzerklärung · Kirmes Launcher</title>
-  <style>
-    * { box-sizing:border-box }
-    body { margin:0; color:#ebf9ff; background:radial-gradient(ellipse at 82% 0%,#103446,transparent 720px),#07121f; font:17px/1.65 "Segoe UI",sans-serif }
-    main { width:min(88%,820px); margin:auto; padding-bottom:40px; overflow-wrap:anywhere; hyphens:auto }
-    header,footer,nav { display:flex; flex-wrap:wrap; align-items:center; gap:10px 24px; font-size:15px }
-    header,footer { padding:24px 0; border-bottom:1px solid #ffffff25 }
-    header b { font-size:21px; margin-right:auto }
-    a,header span,.date { color:#65f4d4; text-underline-offset:4px }
-    a:hover { color:white }
-    a:focus-visible { outline:2px solid #ffd480; outline-offset:4px }
-    h1 { font-size:clamp(28px,6.1vw,56px); letter-spacing:-.04em; line-height:1.12; margin:10px 0 20px }
-    h2 { font-size:clamp(21px,4vw,27px); line-height:1.25; margin:0 0 14px }
-    p,li { color:#c2d5e0; margin:10px 0 }
-    strong { color:#f0f8ff }
-    .date { margin:42px 0 0; text-transform:uppercase; font-weight:700; font-size:13px; letter-spacing:1.7px }
-    nav { padding:16px 0 24px }
-    section { border-top:1px solid #335466; padding:24px 0; scroll-margin-top:12px }
-    section:target h2 { color:#65f4d4 }
-    .note { padding:16px 20px; background:#0d2435; border-left:4px solid #65f4d4; border-radius:8px }
-    ul { padding-left:22px }
-    footer { border-top:1px solid #335466; border-bottom:0 }
-  h3{margin:24px 0 8px;line-height:1.28;font-size:20px}code{overflow-wrap:anywhere} #discord{scroll-margin:20px}</style>
-</head>
-<body>
-<main id="oben">
-  <header>
-    <b><span aria-hidden="true">✳</span> Kirmes Launcher</b>
-    <a href="index.html">Zur Startseite</a>
-    <a href="impressum.html">Impressum</a>
-  </header>
-  <p class="date">Stand <time datetime="2026-12-22">22. Dezember 2026</time></p>
+<html lang="de"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>Datenschutzerklärung · Kirmes Launcher</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090f19;padding:clamp(12px,4vw,44px);font:16px "Segoe UI",sans-serif}
+.pt-usage{scroll-margin-top:24px;margin:40px 0;padding:clamp(20px,4vw,40px);background:#141f2f;color:#f2f7ff;border:1px solid #263447;border-radius:20px;text-align:left}
+.pt-usage h2,.pt-usage h1{font:700 clamp(26px,3vw,34px)/1.2 "Segoe UI",sans-serif;letter-spacing:-.7px;color:#63efcf;margin:0 0 6px}
+.pt-usage .pt-part{display:grid;grid-template-columns:42px minmax(0,1fr);gap:18px;padding:22px 0}
+.pt-usage .pt-part+.pt-part{border-top:1px solid #2b3d51}.pt-usage .pt-part:last-child{padding-bottom:0}
+.pt-usage .pt-ico{display:grid;place-items:center;width:42px;height:42px;background:#15393e;border-radius:12px;color:#63efcf}
+.pt-usage h3{margin:0 0 7px;font:650 19px/1.35 "Segoe UI",sans-serif;color:#f2f7ff}
+.pt-usage p{margin:0;max-width:none;font:400 16px/1.6 "Segoe UI",sans-serif;color:#becde0}
+.pt-usage a{color:#63efcf;text-decoration:underline;text-underline-offset:3px}.pt-usage a:hover,.pt-usage a:focus-visible{color:#f2f7ff}
+@media(max-width:600px){.pt-usage .pt-part{grid-template-columns:32px minmax(0,1fr);gap:10px;padding:18px 0}.pt-usage .pt-ico{width:32px;height:32px;border-radius:9px}.pt-usage .pt-ico svg{width:20px}.pt-usage p{grid-column:1/-1;font-size:15px}.pt-usage .pt-part>div{display:contents}.pt-usage h3{align-self:center;margin:0;font-size:17px}}
+main.pt-usage{max-width:938px;margin:0 auto}main.pt-usage section{display:contents} .pt-brand{color:#63efcf;letter-spacing:1.9px;text-transform:uppercase;font-size:12px;font-weight:650;margin-bottom:12px}
+/* Navigation */
+body{min-height:100vh;background:radial-gradient(ellipse at 86% 0,#103446,transparent 720px),#090f19}
+main.pt-usage{overflow-wrap:anywhere;line-height:1.55}
+.pt-usage a:focus-visible{outline:2px solid #63efcf;outline-offset:4px}
+.pt-brand{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.pt-brand a{letter-spacing:0;text-transform:none;font-size:15px;font-weight:500}
+.pt-nav,.pt-usage nav{display:flex;gap:10px 24px;flex-wrap:wrap;font-size:15px}
+.pt-nav{margin-top:24px;padding-top:22px;border-top:1px solid #2b3d51}
+.pt-nav small{margin-right:auto;align-self:center;color:#a1b3ca;font-size:14px}
+.pt-usage .date{font-size:14px;color:#a1b3ca;margin-bottom:6px}
+.pt-usage .note{border-left:3px solid #63efcf;padding:12px 18px;background:#101925;border-radius:0 10px 10px 0;margin:20px 0}
+.pt-usage nav{padding-bottom:22px}
+.pt-usage section.pt-part{border-top:1px solid #2b3d51;scroll-margin-top:12px}
+.pt-usage h1+section.pt-part{border:0}
+.pt-part h2{margin:0 0 7px;font:650 20px/1.35 "Segoe UI",sans-serif;letter-spacing:normal;color:#f2f7ff}
+.pt-part:target h2,.pt-part h3:not(:first-child){color:#63efcf}
+.pt-part h3:not(:first-child){margin-top:22px;font-size:17px}
+.pt-part p+p,.pt-part ul{margin-top:12px}
+.pt-part address,.pt-part li{font-style:normal;color:#becde0}
+.pt-part ul{padding-left:20px}.pt-part li+li{margin-top:10px}
+.pt-part strong{color:#f2f7ff}
+@media(max-width:600px){
+ .pt-usage section.pt-part>div{display:block;grid-column:1/-1}
+ .pt-usage section.pt-part{display:block;position:relative}
+ section.pt-part .pt-ico{position:absolute;top:18px}
+ section.pt-part h2{display:flex;align-items:center;min-height:32px;margin-left:44px;font-size:18px;margin-bottom:12px}
+ .pt-nav small{width:100%}.pt-nav,.pt-usage nav{gap:12px 18px}
+}
+</style></head>
+<body><main id="oben" class="pt-usage">
+<header class="pt-brand">PixelTreff &nbsp; · &nbsp; Kirmes Launcher<a href="index.html">← Zur Startseite</a></header>
+<p class="date">Stand <time datetime="2026-12-22">22. Dezember 2026</time></p>
   <h1>Datenschutz&shy;erklärung</h1>
   <p class="note">Du entscheidest, ob du auf der Website die Spielversion online prüfst. Die Website verwendet keine eigenen Cookies für Werbung oder Analyse. Beim installierten Launcher laufen Versionsprüfungen automatisch. Ab Version 1.15.0 brauchst du auch <a href="#discord">Discord und eine Freigabe durch PixelTreff</a>.</p>
   <nav aria-label="Inhalt der Datenschutzerklärung">
@@ -49,29 +59,29 @@
     <a href="#nachrichten">Kontakt</a>
     <a href="#rechte">Deine Rechte</a>
   </nav>
-  <section id="kontakt">
+  <section class="pt-part" id="kontakt"><span class="pt-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21a8 7 0 0 1 16 0"/></svg></span><div>
     <h2>Wer ist verantwortlich?</h2>
     <p>Robin Arnold (Misu1998) betreibt diese Website zum Kirmes Launcher. Du erreichst mich unter <a href="mailto:RArnold98@proton.me">RArnold98@proton.me</a>. Meine vollständige Postanschrift steht im <a href="impressum.html">Impressum</a>.</p>
     <p>Diese Erklärung beschreibt die Website und die unten genannten Launcher-Funktionen. Für das Grundspiel, Steam und eigenständige Angebote anderer Entwickler gelten deren eigene Datenschutzhinweise.</p>
-  </section>
-  <section id="website">
+  </div></section>
+  <section class="pt-part" id="website"><span class="pt-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M2 12h20M12 2c-6 5-6 15 0 20 6-5 6-15 0-20"/></svg></span><div>
     <h2>Was passiert beim Seitenaufruf?</h2>
     <p><strong>Bereitstellung über GitHub Pages.</strong> Wenn du die öffentliche Website besuchst, erhält GitHub technische Verbindungsdaten wie deine IP-Adresse, den Zeitpunkt, die angeforderte Datei und Browserangaben. GitHub protokolliert IP-Adressen zur Sicherheit auch ohne Anmeldung. Ich nutze diesen Dienst, um die Seite zuverlässig auszuliefern und vor Missbrauch zu schützen. Rechtsgrundlage ist mein berechtigtes Interesse nach Art. 6 Abs. 1 Buchst. f DSGVO.</p>
     <p>Ich führe für die Website keine eigenen Zugriffsprotokolle. GitHub richtet seine Speicherdauer nach dem jeweiligen Zweck und gesetzlichen Pflichten. Eine feste Frist für die IP-Protokolle von Pages nennt GitHub in der <a href="https://docs.github.com/de/pages/getting-started-with-github-pages/what-is-github-pages">Beschreibung von GitHub Pages</a> nicht. Wenn du eine lokale Kopie auf deinem PC öffnest, entfällt das Hosting durch GitHub Pages.</p>
     <p><strong>Versionsvergleich.</strong> Erst mit einem Klick auf „Spielversion prüfen“ oder „Erneut prüfen“ ruft dein Browser einmalig die Datei <code>status.json</code> von der Website und die öffentliche Spielversion bei <a href="https://www.steamcmd.net/">SteamCMD.net</a> ab. Das gilt auch für die lokale Vorschau. Die Anfrage an SteamCMD.net enthält die öffentliche Spielnummer 3310530. Der Dienst erhält deine IP-Adresse und technische Anfragedaten. Die Website übermittelt dabei weder deine Steam-Kennung noch deine DLC-Liste oder deinen Spielstand.</p>
     <p>Mein berechtigtes Interesse ist, vor möglichen Problemen nach Spielupdates zu warnen (Art. 6 Abs. 1 Buchst. f DSGVO). Die Website behält das Ergebnis nur für die aktuelle Anzeige. Der Anbieter veröffentlicht in seiner API-Dokumentation keine verbindlichen Angaben zur Dauer seiner Protokollierung oder zu den Verarbeitungsorten.</p>
     <p><strong>Verarbeitung im Ausland.</strong> GitHub, Inc. und GitHub B.V. können Daten unter anderem in den USA verarbeiten. GitHub nennt für erfasste Übermittlungen in die USA das EU-US Data Privacy Framework und für weitere Übermittlungen insbesondere EU-Standardvertragsklauseln. Einzelheiten und Verweise auf die Garantien findest du in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>. Du kannst auch bei mir eine Kopie der einschlägigen Garantien anfragen.</p>
-  </section>
-  <section id="vorschau">
+  </div></section>
+  <section class="pt-part" id="vorschau"><span class="pt-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8M12 7v5l3 2"/></svg></span><div>
     <h2>Frühere Browserdaten</h2>
     <p>Falls du früher den Dienstplan im Browser ausprobiert hast, kann dein Beispielplan noch unter <code>kirmes.website.dienstplan.v1</code> im lokalen Browserspeicher liegen. Die Website liest und aktualisiert ihn nicht mehr. Die Daten haben keine feste Ablaufzeit. Du kannst sie in den Browsereinstellungen über die Websitedaten für <code>misu1998.github.io</code> löschen. Dabei können auch andere lokale Daten dieser Adresse verloren gehen.</p>
-  </section>
-  <section id="wetter">
+  </div></section>
+  <section class="pt-part" id="wetter"><span class="pt-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19a5 5 0 0 1-1-10 7 7 0 0 1 13 2 4 4 0 0 1-1 8Z"/></svg></span><div>
     <h2>Live-Wetter im Spiel</h2>
     <p>Die Ortssuche der Wetter-Mod übermittelt deine Eingabe an die OpenMeteo GmbH in der Schweiz. Beim Wetterabruf erhält der Dienst die Koordinaten des gewählten Orts. Bei beiden Anfragen fallen außerdem IP-Adresse und technische Verbindungsdaten an.</p>
     <p>Mein berechtigtes Interesse ist, dir auf Wunsch die örtliche Vorhersage anzuzeigen (Art. 6 Abs. 1 Buchst. f DSGVO). Open-Meteo verarbeitet die Anfragen eigenverantwortlich und löscht nach <a href="https://open-meteo.com/en/terms">eigenen Angaben</a> die Protokolle der kostenlosen Schnittstelle nach 90 Tagen.</p>
-  </section>
-  <section id="launcher">
+  </div></section>
+  <section class="pt-part" id="launcher"><span class="pt-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h20v13H2zM12 17v4M7 21h10"/></svg></span><div>
     <h2>Downloads und installierter Launcher</h2>
     <p><strong>Bestätigung der Hinweise.</strong> Im Installationsassistenten und beim ersten Start des installierten Launchers bestätigst du, dass du diese Hinweise zur Kenntnis genommen hast. Ohne Bestätigung kannst du den jeweiligen Schritt abbrechen. Die Bestätigung ist keine Einwilligung in zusätzliche Datenverarbeitung.</p>
     <p>Der Assistent merkt sich das Häkchen nur für den laufenden Installationsvorgang. Bei der Installation erstellt er eine zufällige Kennung im Ordner „Hinweise“. Der Launcher speichert die Bestätigung pro Installation und Windows-Konto lokal unter <code>%LocalAppData%\KirmesLauncher\Datenschutzhinweise</code>. Bei einer portablen Kopie ohne Kennung dient ein aus dem Installationspfad berechneter Wert zur Zuordnung. Es erfolgt keine Übertragung dieser Bestätigung. Sie bleibt bis zur Löschung der lokalen Bestätigungsdatei gespeichert. So entfällt die Abfrage bei weiteren Starts derselben Installation.</p>
@@ -82,8 +92,8 @@
       <li><strong>Lokale Daten.</strong> Einstellungen, Mod-Auswahl, Notizen, letzter Spielstart, Spielzeit insgesamt und gegebenenfalls je Mod, ausgewählte Profilbilder, Karriere und Sicherungen liegen auf deinem PC. Der Launcher merkt sich dort auch, dass du den Starthinweis gesehen hast. Die integrierte Browseransicht nutzt einen lokalen WebView2-Ordner. Die Daten bleiben dort, bis sie überschrieben oder gelöscht werden. Beim Zurücksetzen einer Karriere können separate Sicherungen erhalten bleiben.</li>
       <li><strong>Live-Wetter.</strong> Bei der Ortssuche und beim Wetterabruf werden Suchtext beziehungsweise Ortskoordinaten wie im Abschnitt <a href="#wetter">Wetter</a> beschrieben an Open-Meteo gesendet. Der gewählte Ort und das Abrufintervall können auf dem PC gespeichert werden. Bei aktivem Live-Wetter können weitere Anfragen im eingestellten Intervall erfolgen.</li>
     </ul>
-  </section>
-  <section id="discord">
+  </div></section>
+  <section class="pt-part" id="discord"><span class="pt-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H9l-6 4ZM7 9h10M7 13h6"/></svg></span><div>
     <h2>Discord und der Zugang zum Launcher ab Version 1.15.0</h2>
     <p>Der Link zur Community öffnet eine Einladung bei Discord. Dabei erhält Discord Verbindungsdaten und kann den Aufruf einem angemeldeten Konto zuordnen. Das Öffnen der Einladung stellt keine Zugangsanfrage.</p>
     <h3>Wann brauche ich eine Freigabe?</h3>
@@ -106,25 +116,21 @@
     <h3>Wer verarbeitet Daten und wo?</h3>
     <p>Cloudflare stellt den Anmeldedienst über Workers und D1 bereit. Dabei verarbeitet Cloudflare auch technische Verbindungsdaten wie IP-Adresse und Zeitpunkt. Ich verwende für die Zugangsdatenbank den EU-Speicherbereich. Die Verarbeitung von Netzwerkanfragen und die Dienste von Discord sind nicht auf die EU beschränkt. Für den Europäischen Wirtschaftsraum ist Discord Netherlands B.V. für die eigenen Dienste von Discord verantwortlich. Daten können insbesondere in den USA verarbeitet werden. Je nach Empfänger und Verarbeitung gelten Angemessenheitsbeschlüsse für zertifizierte Empfänger oder EU-Standardvertragsklauseln. Einzelheiten und Garantien findest du in den <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Cloudflare-Datenschutzbedingungen</a>, den <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare-Datenschutzhinweisen</a> und der <a href="https://discord.com/privacy">Discord-Datenschutzerklärung</a>. Für nähere Angaben und Kopien der einschlägigen Garantien kannst du dich an mich wenden.</p>
     <p>Auskunft, Berichtigung und Löschung kannst du auch ohne Discord-Zugang per <a href="mailto:RArnold98@proton.me">E-Mail</a> beantragen. Nenne möglichst die Anfragenummer. Sende kein Passwort und keinen Zugangsschlüssel.</p>
-  </section>
-  <section id="nachrichten">
+  </div></section>
+  <section class="pt-part" id="nachrichten"><span class="pt-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg></span><div>
     <h2>Kontakt und öffentliche Beiträge</h2>
     <p><strong>E-Mail.</strong> Wenn du mir schreibst, nutze ich deine Adresse, gegebenenfalls deinen Namen, den Inhalt, Anhänge und Zeitangaben, um dein Anliegen zu beantworten. Dafür verwende ich <a href="https://proton.me/mail/privacy-policy">Proton Mail</a> der Proton AG, Schweiz. Mein berechtigtes Interesse ist die Bearbeitung deiner Nachricht (Art. 6 Abs. 1 Buchst. f DSGVO). Ich bewahre den Schriftwechsel so lange auf, wie es für die Bearbeitung und Rückfragen erforderlich ist. Gesetzliche Aufbewahrungspflichten und die Geltendmachung oder Abwehr von Ansprüchen können eine längere Aufbewahrung erfordern.</p>
     <p>Für Datenübermittlungen in die Schweiz an Proton und Open-Meteo besteht ein <a href="https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en">Angemessenheitsbeschluss der EU-Kommission</a> nach Art. 45 DSGVO.</p>
     <p><strong>Ideen und Fehlerberichte.</strong> Die Links öffnen GitHub. Wenn du dort einen Beitrag abschickst, sind dein GitHub-Profilname, der Text und Anhänge öffentlich sichtbar und können auch nach dem Schließen des Beitrags sichtbar bleiben. Bitte entferne vorher persönliche Daten aus Texten und Bildern. Nutze für private Anliegen die E-Mail-Adresse oben. Ich nutze die Beiträge zur Fehlerbehebung und Weiterentwicklung des Projekts (Art. 6 Abs. 1 Buchst. f DSGVO).</p>
     <p>Ortssuche, Downloads und Kontakt sind freiwillig. Ohne die jeweiligen Angaben kann ich die betreffende Funktion oder eine Antwort nicht anbieten. Eine gesetzliche oder vertragliche Pflicht zur Angabe besteht hier nicht. Über deinen Zugang entscheidet das Team. Es gibt keine ausschließlich automatisierte Entscheidung im Sinne von Art. 22 DSGVO und kein Profiling.</p>
-  </section>
-  <section id="rechte">
+  </div></section>
+  <section class="pt-part" id="rechte"><span class="pt-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3 8 8 11 5-3 8-6 8-11V5L12 2ZM8 12l3 3 5-6"/></svg></span><div>
     <h2>Deine Rechte</h2>
     <p>Du kannst unter den gesetzlichen Voraussetzungen Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit verlangen. Eine erteilte Einwilligung kannst du jederzeit für die Zukunft widerrufen. Die Rechtmäßigkeit der vorherigen Verarbeitung bleibt davon unberührt.</p>
     <p class="note"><strong>Widerspruch nach Art. 21 DSGVO.</strong> Wenn ich Daten aufgrund berechtigter Interessen verarbeite, kannst du aus Gründen deiner besonderen Situation jederzeit widersprechen. Schreib mir dazu an <a href="mailto:RArnold98@proton.me">RArnold98@proton.me</a>. Ich beende die Verarbeitung, sofern ich keine überwiegenden zwingenden schutzwürdigen Gründe nachweise oder die Daten für Rechtsansprüche benötige.</p>
     <p>Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, etwa an deinem Wohnort, am Arbeitsplatz, am Ort des vermuteten Verstoßes oder beim <a href="https://www.tlfdi.de/">Thüringer Landesbeauftragten für den Datenschutz und die Informationsfreiheit</a>.</p>
-  </section>
-  <footer>
-    <a href="#oben">Nach oben ↑</a>
-    <a href="index.html">Zur Startseite</a>
-    <a href="impressum.html">Impressum</a>
-  </footer>
-</main>
-</body>
-</html>
+  </div></section>
+<footer class="pt-nav"><small>© 2026 PixelTreff</small><a href="#oben">Nach oben ↑</a>
+<a href="index.html#nutzung">Nutzungshinweise</a>
+<a href="impressum.html">Impressum</a></footer>
+</main></body></html>
