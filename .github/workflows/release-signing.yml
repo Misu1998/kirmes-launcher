@@ -1,0 +1,84 @@
+name: Release signieren
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Vorhandener Entwurf, z. B. v1.15.26"
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  sign:
+    if: github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    environment: release-signing
+    steps:
+      - name: Entwurf prüfen und signieren
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          SIGNING_KEY: ${{ secrets.RELEASE_SIGNING_KEY }}
+          EXPECTED_PUBLIC: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEhf6E1lnJCe03/ZKDe6EWWf/FBVe7s9vqeEFSKjjZRZbKAJs4Rv2jG7j8J1yFXV+fXoUDiqgJeGTkMJHmF0ht4Q==
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if ($env:TAG -notmatch '^v\d+\.\d+\.\d+$') { throw 'Ungültiger Tag' }
+          $repo = $env:GITHUB_REPOSITORY
+          $release = gh release view $env:TAG --repo $repo --json isDraft,assets,tagName | ConvertFrom-Json
+          if ($LASTEXITCODE -or !$release.isDraft) { throw 'Nur unveröffentlichte Entwürfe sind erlaubt.' }
+          $names = @($release.assets.name)
+          foreach ($n in @('KirmesLauncher.zip','KirmesLauncher-Setup.exe')) {
+            if ($n -notin $names) { throw "Datei fehlt: $n" }
+          }
+          $dir = Join-Path $env:RUNNER_TEMP ([guid]::NewGuid().ToString())
+          New-Item -ItemType Directory $dir | Out-Null
+          try {
+            gh release download $env:TAG --repo $repo --pattern 'KirmesLauncher.zip' --dir $dir
+            if ($LASTEXITCODE) { throw 'Download fehlgeschlagen' }
+            $zipPath = Join-Path $dir 'KirmesLauncher.zip'
+            $zip = [IO.Compression.ZipFile]::OpenRead($zipPath)
+            try {
+              $entries = @($zip.Entries | ForEach-Object FullName)
+              if (@($entries | Where-Object { $_ -match '(^/|\\|(^|/)\.\.(/|$)|:)' }).Count -or
+                  @($entries | Sort-Object -Unique).Count -ne $entries.Count) { throw 'Ungültige ZIP-Pfade' }
+              foreach ($n in @('Versionen.json','KirmesLauncher.exe')) {
+                if ($n -notin $entries) { throw "Paketdatei fehlt: $n" }
+              }
+              $reader = [IO.StreamReader]::new($zip.GetEntry('Versionen.json').Open())
+              try { $versions = $reader.ReadToEnd() | ConvertFrom-Json -AsHashtable } finally { $reader.Dispose() }
+              if ($versions['KirmesLauncher.exe'] -ne $env:TAG.Substring(1)) { throw 'Launcher-Version passt nicht zum Tag' }
+              foreach ($n in $versions.Keys) {
+                if ($versions[$n] -notmatch '^\d+\.\d+\.\d+$') { throw 'Ungültige Version' }
+                if ($n -eq 'KirmesLauncher.exe') { continue }
+                if ($n -notmatch '^[A-Za-z0-9]+\.dll$' -or "Mods/$n" -notin $entries) { throw "Mod fehlt: $n" }
+              }
+              if (@($entries | Where-Object { $_ -like 'Mods/*.dll' }).Count -ne ($versions.Count - 1)) { throw 'Modliste stimmt nicht überein' }
+            } finally { $zip.Dispose() }
+            $hash = (Get-FileHash $zipPath -Algorithm SHA256).Hash
+            $payload = [Text.Encoding]::UTF8.GetBytes((@{Hash=$hash;Versions=$versions} | ConvertTo-Json -Depth 10 -Compress))
+            $key = [Security.Cryptography.ECDsa]::Create()
+            $secret = $null
+            try {
+              $secret = [Convert]::FromBase64String($env:SIGNING_KEY)
+              $read = 0
+              $key.ImportPkcs8PrivateKey($secret, [ref]$read)
+              if ([Convert]::ToBase64String($key.ExportSubjectPublicKeyInfo()) -ne $env:EXPECTED_PUBLIC) { throw 'Falscher Signaturschlüssel' }
+              $signature = $key.SignData($payload, [Security.Cryptography.HashAlgorithmName]::SHA256)
+            } finally {
+              $key.Dispose()
+              if ($secret) { [Array]::Clear($secret) }
+              Remove-Item Env:SIGNING_KEY -ErrorAction SilentlyContinue
+            }
+            $feed = @{Payload=[Convert]::ToBase64String($payload);Signature=[Convert]::ToBase64String($signature)} | ConvertTo-Json -Compress
+            $file = Join-Path $dir 'Update.json'
+            [IO.File]::WriteAllText($file, $feed)
+            $check = gh release view $env:TAG --repo $repo --json isDraft | ConvertFrom-Json
+            if ($LASTEXITCODE -or !$check.isDraft) { throw 'Entwurf nicht mehr verfügbar' }
+            gh release upload $env:TAG $file --repo $repo --clobber
+            if ($LASTEXITCODE) { throw 'Upload fehlgeschlagen' }
+            Write-Output 'Update.json liegt im Release-Entwurf. Veröffentlichung bitte separat prüfen.'
+          } finally {
+            Remove-Item -LiteralPath $dir -Recurse -Force -ErrorAction SilentlyContinue
+          }
+
