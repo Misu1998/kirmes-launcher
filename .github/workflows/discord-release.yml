@@ -13,7 +13,7 @@ permissions: {}
 jobs:
   discord:
     if: >-
-      github.repository == 'Misu1998/kirmes-launcher' &&
+      github.repository == 'PixelTreff/kirmes-launcher' &&
       github.run_attempt == 1 &&
       ((github.event_name == 'release' && !github.event.release.prerelease && !github.event.release.draft) ||
        (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.announce_11432))
@@ -32,7 +32,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
-          count=$(gh api 'repos/Misu1998/kirmes-launcher/actions/workflows/discord-release.yml/runs?event=workflow_dispatch&status=success&per_page=1' --jq '.total_count')
+          count=$(gh api 'repos/PixelTreff/kirmes-launcher/actions/workflows/discord-release.yml/runs?event=workflow_dispatch&status=success&per_page=1' --jq '.total_count')
           [[ "$count" =~ ^[0-9]+$ ]]
           echo "count=$count" >> "$GITHUB_OUTPUT"
       - name: Versionshinweise in Discord posten
@@ -76,7 +76,7 @@ jobs:
 
           async function send(event, endpoint, request) {
             const release = event.release;
-            if (!release || event.action !== 'published' || event.repository?.full_name !== 'Misu1998/kirmes-launcher') return;
+            if (!release || event.action !== 'published' || event.repository?.full_name !== 'PixelTreff/kirmes-launcher') return;
             const payload = card(release);
             if (!payload) return;
             if (!/^https:\/\/discord\.com\/api\/webhooks\/\d+\/[A-Za-z0-9._-]+$/.test(endpoint || '')) {
