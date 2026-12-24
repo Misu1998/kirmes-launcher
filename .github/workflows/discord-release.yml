@@ -42,8 +42,8 @@ jobs:
         shell: bash
         run: |
           node <<'NODE'
-          const repo = 'https://github.com/Misu1998/kirmes-launcher';
-          const site = 'https://misu1998.github.io/kirmes-launcher/';
+          const repo = 'https://github.com/PixelTreff/kirmes-launcher';
+          const site = 'https://pixeltreff.github.io/kirmes-launcher/';
           function card(release) {
             const {tag_name: tag, body = '', name = ''} = release;
             if (release.draft || release.prerelease || !/^v\d+\.\d+\.\d+$/.test(tag)) return null;
