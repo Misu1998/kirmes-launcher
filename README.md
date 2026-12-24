@@ -2,7 +2,7 @@
 
 25 Mods für Fairground Online im Einzelspieler. Kostenlos für Windows x64.
 
-**[Windows-Setup](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe)** · **[ZIP-Alternative](https://github.com/Misu1998/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://misu1998.github.io/kirmes-launcher/) · [Versionen](https://github.com/Misu1998/kirmes-launcher/releases)
+**[Windows-Setup](https://github.com/PixelTreff/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe)** · **[ZIP-Alternative](https://github.com/PixelTreff/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://pixeltreff.github.io/kirmes-launcher/) · [Versionen](https://github.com/PixelTreff/kirmes-launcher/releases)
 
 **Aktuell · Kirmes Launcher 1.15.3**
 
@@ -12,7 +12,7 @@ Die Mod-Übersicht, Beschreibungen und Bedienhinweise findest du nach der Freiga
 
 Der Kirmes Launcher ist ein Fanprojekt von PixelTreff für den Einzelspieler. Schließe vor der Installation das Spiel und sichere deine Spielstände und Mods. Bei einem Fehler helfen uns auf [PixelTreff bei Discord](https://discord.gg/4pNVFHYAgg) die genaue Fehlermeldung und die Versionsnummern von Spiel und Launcher.
 
-[Häufige Fragen zu Freigabe, Karrieresicherung und Weitergabe](https://misu1998.github.io/kirmes-launcher/#nutzung)
+[Häufige Fragen zu Freigabe, Karrieresicherung und Weitergabe](https://pixeltreff.github.io/kirmes-launcher/#nutzung)
 
 ## Einrichtung
 
@@ -25,8 +25,8 @@ Der Kirmes Launcher ist ein Fanprojekt von PixelTreff für den Einzelspieler. Sc
 
 Sichere vor einem Update deine Karriere und schließe das Spiel. Aktualisiere den Launcher und die verwendeten Mods im Update-Center. Normale Updates im selben Ordner behalten die Freigabe.
 
-[Datenschutz](https://misu1998.github.io/kirmes-launcher/datenschutz.html) · [Impressum](https://misu1998.github.io/kirmes-launcher/impressum.html) · [Fehler melden](https://github.com/Misu1998/kirmes-launcher/issues)
+[Datenschutz](https://pixeltreff.github.io/kirmes-launcher/datenschutz.html) · [Impressum](https://pixeltreff.github.io/kirmes-launcher/impressum.html) · [Fehler melden](https://github.com/PixelTreff/kirmes-launcher/issues)
 
 ### Projekt und Weitergabe
 
-© 2026 PixelTreff · Kirmes Launcher und eigene Mod-Beiträge. Den offiziellen Download findet ihr unter https://misu1998.github.io/kirmes-launcher/. Bitte verlinkt diese Seite und fragt vor einer eigenen Veröffentlichung des Pakets oder einer bearbeiteten Fassung an. Gesetzliche Nutzungsbefugnisse und Rechte Dritter bleiben unberührt. Für Drittkomponenten gelten die jeweiligen Bedingungen.
+© 2026 PixelTreff · Kirmes Launcher und eigene Mod-Beiträge. Den offiziellen Download findet ihr unter https://pixeltreff.github.io/kirmes-launcher/. Bitte verlinkt diese Seite und fragt vor einer eigenen Veröffentlichung des Pakets oder einer bearbeiteten Fassung an. Gesetzliche Nutzungsbefugnisse und Rechte Dritter bleiben unberührt. Für Drittkomponenten gelten die jeweiligen Bedingungen.
