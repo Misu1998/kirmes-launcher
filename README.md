@@ -4,7 +4,7 @@
 
 **[Windows-Setup](https://github.com/PixelTreff/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe)** · **[ZIP-Alternative](https://github.com/PixelTreff/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://pixeltreff.github.io/kirmes-launcher/) · [Versionen](https://github.com/PixelTreff/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.15.26**
+**Aktuell · Kirmes Launcher 1.15.27**
 
 Die Mod-Übersicht, Beschreibungen und Bedienhinweise findest du nach der Freigabe im Launcher.
 
@@ -23,7 +23,7 @@ Der Kirmes Launcher ist ein Fanprojekt von PixelTreff für den Einzelspieler. Sc
 
 ## Updates
 
-Sichere vor einem Update deine Karriere und schließe das Spiel. Für den Umstieg auf 1.15.26 ist wegen des neuen Update-Signaturschlüssels einmalig das aktuelle Setup (oder die ZIP) erforderlich. Danach aktualisierst du den Launcher und die verwendeten Mods wieder im Update-Center. Normale Updates im selben Ordner behalten die Freigabe.
+Sichere vor einem Update deine Karriere und schließe das Spiel. Für den Umstieg auf 1.15.27 ist wegen des neuen Update-Signaturschlüssels einmalig das aktuelle Setup (oder die ZIP) erforderlich. Danach aktualisierst du den Launcher und die verwendeten Mods wieder im Update-Center. Normale Updates im selben Ordner behalten die Freigabe.
 
 [Datenschutz](https://pixeltreff.github.io/kirmes-launcher/datenschutz.html) · [Impressum](https://pixeltreff.github.io/kirmes-launcher/impressum.html) · [Fehler melden](https://github.com/PixelTreff/kirmes-launcher/issues)
 
